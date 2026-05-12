@@ -1,4 +1,4 @@
-[Sprints](./Sprints)
-[Sprint Retrospectives](./Sprint Retrospective)
-[Project History](./Project History)
-[Meeting minutes](./Meeting minutes)
+[Sprints](./Sprints) <br>
+[Sprint Retrospectives](./sprint-retrospective) <br>
+[Project History](./project-history) <br>
+[Meeting minutes](./meeting-minutes) <br>
