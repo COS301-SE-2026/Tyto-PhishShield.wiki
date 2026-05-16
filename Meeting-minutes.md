@@ -1,3 +1,30 @@
+## Minutes of the Meeting (internal)
+1. Meeting Details
+	Project Name: 
+	Client: Tyto/DNS
+	Meeting Number: 06
+	Meeting Type: Standup meeting
+	Date: 11/05/2026
+	Time: 14:00
+	Location: Chemistry 2-1 (Orbital)
+2. Attendees
+	FiveGuys (all members present)
+3. Apologies
+	None.
+4. Discussion summary
+	- Frikkie + Nico: Display and discuss wireframes (Figma) currently available, and features to be added on selected frames.
+	- Nico mentioned certain difficulties conntected to the insert of the "Report Phishing" add-in in Outlook - specifically across the different
+          platforms. It was decided to use the web-based version for Demo 1 as this is currently working.
+	- Heindrich mentioned that Auth0 is set up and ready to use (backend, stores passwords securely). Mention of type ORM is useful since it does not
+          formally require a set up DB, it allows for (pseudo) mock ups. Login and Registration is almost set up.
+	- Josua: Documentation update - move some to github Wiki (i.e. Scrum Documents). Test cases for Demo 1 (use cases) to be set up. Josua also 
+          mentioned that the Architecture diagram is to be finalised by him, and that he started with the construction of the Domain Model. 
+	- Frikkie + Nico: Get started on several role-dependent React pages that need to be rendered (especially for Demo 1).
+	- Darius: Succeeded in the setting up of the env file (also mentioned that there will be several adjustments/versions) in the future. He also has 
+          succeeded in the setup of Docker (template), and that the Mail Service is currently being set up.
+        - All of the above features mentioned is in relation to the specific use cases that is to be implemented for Demo 1.
+5. Next Meeting
+	- 14 May 2026 (Catchup with Industry Mentors)
 
 ## Minutes of the Meeting (internal)
 1. Meeting Details
