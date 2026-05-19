@@ -9,7 +9,7 @@
 ## Backend Documentation
 - [[Backend Accounts Service Guide]]
 - [[Auth0 Reference Guide]]
-- [[Backend API-Gateway Guide]]
+- [[Backend API‐Gateway Guide]]
 
 ## Frontend Documentation
 - [[Frontend Account Service and Auth Integration]]
