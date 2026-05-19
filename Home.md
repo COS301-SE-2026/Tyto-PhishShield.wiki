@@ -2,9 +2,16 @@
 
 
 ## Meet the Team:
-
+> Add team member profiles here.
 ## Our workflow:
 [Scrum documents](./Scrum)
 
+## Backend Documentation
+- [[Backend Accounts Service Guide]]
+- [[Auth0 Reference Guide]]
+
+## Frontend Documentation
+- [[Frontend Account Service and Auth Integration]]
+
 ## How to use Tyto-PhishShield
-<Link to a guide on how to set up and use the system>
+> Setup and usage guide coming soon.
