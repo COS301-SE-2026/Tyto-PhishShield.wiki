@@ -2,7 +2,7 @@
 1. **Meeting Details** <br>
 	Project Name: Tyto-PhishShield <br>
 	Client: Tyto/DNS <br>
-	Meeting Number: 07 <br>
+	Meeting Number: 08 <br>
 	Meeting Type: Standup meeting <br>
 	Date: 18/05/2026 <br>
 	Time: 14:00 <br>
@@ -18,6 +18,37 @@
 	- Josua shared that the last weeks work will be soon integrated into the dev branch and that integration should soon start taking place.
 5. **Next Meeting **<br>
 	- 20 May 2026 (standup) <br>
+
+## Minutes of the Meeting (Industry mentors)
+1. **Meeting Details** <br>
+	Project Name: Tyto-PhishShield <br>
+	Client: Tyto/DNS <br>
+	Meeting Number: 07 <br>
+	Meeting Type: Standup meeting <br>
+	Date: 18/05/2026 <br>
+	Time: 14:00 <br>
+	Location: Colabs <br>
+2. **Attendees **<br>
+	FiveGuys (all members present); Michael Horwitz; Gilles Teuwen  <br>
+3. **Apologies **<br>
+	None <br>
+4. **Discussion summary **<br>
+	- Technical progress updates and architectural guidance facilitate finalizing the primary vertical slice for the upcoming demo.
+	- The team decided to implement the Remote Procedure Call (RPC) pattern for managing event-driven dependencies that require request-response feedback.
+	- Backend services and Outlook add-ins are deployed. Unit testing for account services is currently underway.
+	- The team prioritized a functional vertical slice for the demo. Continuous deployment was mandated to mitigate integration risks.
+	- Mockups were reviewed with additions requested for event tracking. A practice demo is scheduled for next Thursday.
+	- The team decided to include a granular email reporting feature in the project scope to allow users to track specific email event statuses and outcomes.
+	- The team decided to use the GitHub Container Registry for storing and managing container images for the project.
+	- More meeting details:
+(i) Josua reports that the team has focused on documentation and initial setup, including the frontend project files and Figma designs. Nico is developing the Outlook add-in, while the team has successfully deployed the account service, email service, and API gateway on the backend.
+(ii) Heindrich confirms that the basic account service, specifically the login and registration functionality required for the first demo, is complete and utilizes Auth0 for authorization. He is currently transitioning to writing unit and end-to-end tests for this service.
+(iii) Darius has established the emailing service for saving and sending emails and has created the necessary Docker file templates and configuration files to support the service.
+(iv) Nico has the Outlook add-in working on the web version of Outlook and is currently resolving mobile manifest issues. Frikkie and Nico have completed extensive Figma wireframes and design work, with plans to begin React development after upcoming tests to ensure backend-to-frontend endpoint integration. 
+(v) Michael and Gilles emphasize that for the demo scheduled for next Friday, the team should prioritize a functional "vertical" slice of the system rather than focusing solely on design polish. They highlight that demonstrating a working use case is more valuable for this stage than having multiple unfinished components. Gilles strongly advises the team to implement continuous deployment immediately. He notes that identifying and fixing individual deployment errors as they occur is significantly more efficient than attempting to resolve a large stack of integration issues at the end of the project. Gilles explains the technical distinction between HTTP and event-driven systems, noting that event-driven architectures do not provide request-response behavior by default. He recommends that the team use Remote Procedure Calls for operations requiring confirmation—such as user creation—while confirming that standard publish-subscribe patterns are appropriate for "fire-and-forget" events like XP updates or general email notifications.
+(vi) Michael intends to coordinate with the DevOps team regarding the DNS records. Additionally, they instruct the team to test SSH access to the server using port 24822 to verify VPN requirements. Gilles suggests that the team utilize the GitHub Container Registry for Docker builds, as the project repository is public.
+5. **Next Meeting **<br>
+	- 18 May 2026 (standup) <br>
 
 ## Minutes of the Meeting (internal)
 1. **Meeting Details** <br>
