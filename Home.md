@@ -2,9 +2,17 @@
 
 
 ## Meet the Team:
-> Add team member profiles here.
+
+| Name | Role | Fun Fact |
+| --- | --- | --- |
+| Josua Louw | Team Lead / Integration Master | I spent 12 hours fixing XP display :) |
+| Darius Erasmus | Backend Dev / Mailing service dev | trekkers |
+| Heindrich Jansen | Backend Dev / Auth Master | Waar die vroutjies nie vry nie, gaan Heindrich nie bly nie |
+| Nico Theron | Frontend Dev / Outlook looker | I did aim in 3rd year |
+| Frikkie Malan | Frontend Dev / UI Master | I am a doctor but not the useful kind |
+
 ## Our workflow:
-[Scrum documents](./Scrum)
+[[Scrum]]
 
 ## Backend Documentation
 - [[Backend Accounts Service Guide]]
@@ -15,4 +23,5 @@
 - [[Frontend Account Service and Auth Integration]]
 
 ## How to use Tyto-PhishShield
+[Quick set up](https://github.com/COS301-SE-2026/Tyto-PhishShield/blob/main/docs/setup-instructions/README.md)
 > Setup and usage guide coming soon.
