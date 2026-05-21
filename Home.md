@@ -6,7 +6,7 @@
 | Name | Role | Fun Fact |
 | --- | --- | --- |
 | Josua Louw | Team Lead / Integration Master | I spent 12 hours fixing XP display :) |
-| Darius Erasmus | Backend Dev / Mailing service dev | trekkers |
+| Darius Erasmus | Backend Dev / Mailing service dev | I only have 2 pets, one a rabbit and the other a tortoise |
 | Heindrich Jansen | Backend Dev / Auth Master | Waar die vroutjies nie vry nie, gaan Heindrich nie bly nie |
 | Nico Theron | Frontend Dev / Outlook looker | I did aim in 3rd year |
 | Frikkie Malan | Frontend Dev / UI Master | I am a doctor but not the useful kind |
