@@ -22,5 +22,5 @@ Dates: 25 May 2026 - 5 June 2026
 |                 | Team meeting @14:30 - 15:30 | 15 min Stand up @14:00 | Industry meeting @13:30 - 14:30 | 15 min Stand up @13:00 | Team meeting @13:30 - 14:30 |                           | 15 min Stand up @14:00 |  Industry meeting @13:30 - 14:30   | Sprint Retrospective |      |
 |                 |        Dev + testing        |     Dev + testing      |          Dev + testing          |     Dev + testing      |        Dev + testing        |       Dev + testing       |     Dev + testing      |           Dev + testing            |                      | <br> |
 
-Use cases to implement: 
+Use cases to implement: UC-6, UC-8, UC-9 (UC-10) <br>
  <br>
