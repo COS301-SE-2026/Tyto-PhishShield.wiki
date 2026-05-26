@@ -24,3 +24,18 @@ Dates: 25 May 2026 - 5 June 2026
 
 Use cases to implement: UC-6, UC-8, UC-9, UC-10 <br>
  <br>
+Start working on connecting more items from frontend to api-gateway. <br>
+Start making secure routing in the frontend between pages. <br>
+Start adding needed functionality in the email service. <br>
+Develop page for scheduling campaigns. <br>
+Expand outlook addin.<br>
+Start developing the report service. <br>
+Start developing the XP service. <br>
+Start working on the event system. <br>
+Start deploying to the main server. <br>
+<br>
+(Outlook add-in) Major: Nico, Minor: Darius <br>
+(Email service) Major: Darius, Minor: Nico <br>
+(Accounts service) Major: Heindrich, Minor: Josua <br>
+(Frontend website) Major: Frikkie, Minor: Nico <br>
+(DevOps) Major: Josua, Minor: Darius <br>
