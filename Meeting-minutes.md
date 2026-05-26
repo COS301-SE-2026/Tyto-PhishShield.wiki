@@ -1,5 +1,37 @@
 ## Minutes of the Meeting (internal)
 1. **Meeting Details** <br>
+	Project Name: Tyto-PhishShield <br>
+	Client: Tyto/DNS <br>
+	Meeting Number:  <br>
+	Meeting Type: Sprint planning meeting <br>
+	Date: 26/05/2026 <br>
+	Time: 12:30 <br>
+	Location: online <br>
+2. **Attendees**<br>
+	FiveGuys (all members present) <br>
+3. **Apologies**<br>
+	None. <br>
+4. **Discussion summary**<br>
+	- Josua spoke with Darius about the emailing system on what steps need to be done next.
+	- Darius said that he will work on the mailing service to make sure it has all the required functionality. He will also merge the current scheduling endpoint into the backend branch.
+	- Josua showed the team on the next few steps that the team will need to work on in the current sprint.
+	- Nico said he will work on the frontend page for the scheduling of campaigns to work with Darius's scheduling endpoint. Nico also said he will continue working on the outlook add-in component so that it can work for other outlook versions etc.
+	- Heindrich said he will work on the accounts service to make sure it does all that it needs to especially focusing on returning email and roles of users. 
+	- Frikkie will work on the frontend design and begin connecting API-gateway endpoints to the frontend so that the two systems can begin to be more dynamic.
+	- Josua explained how one can just make API-gateway endpoints without implementing them currently so that the frontend and backend developers can just have an idea on all the data needed for the frontend.
+	- Josua also said he will begin setting up new services and do research for the event system. He will also continue working on the docker files to make sure that the containers are secure as well as looking into deploying the current accounts service so that CD can begin to be setup.
+	- At the end of the meeting Darius and Josua spoke on some potential questions that can be asked with the industry mentors on how to have a proper CD line and project file management.
+
+5. **Next Meeting**<br>
+	- 27 May 2026 (standup) <br>
+
+## Minutes of the Meeting
+
+## Minutes of the Meeting
+
+
+## Minutes of the Meeting (internal)
+1. **Meeting Details** <br>
 	Project Name: Tyto-PhishShield <br>
 	Client: Tyto/DNS <br>
 	Meeting Number: 08 <br>
@@ -7,16 +39,16 @@
 	Date: 18/05/2026 <br>
 	Time: 14:00 <br>
 	Location: Colabs <br>
-2. **Attendees **<br>
+2. **Attendees**<br>
 	Josua, Darius, Nico, Heindrich <br>
-3. **Apologies **<br>
+3. **Apologies**<br>
 	Frikkie excused himself since he needed to attend a graduation <br>
-4. **Discussion summary **<br>
+4. **Discussion summary**<br>
 	- Nico shared on how the frontend development is going. The design specifications website is being set up and that Frikkie has set up a few of the pages for the frontend website view.
 	- Heindrich said that the auth service should be good and that the accounts service will be seen to as well as the api-gateway.
 	- Darius said that the mailing service should be almost done and that he will also work on the api-gateway.
 	- Josua shared that the last weeks work will be soon integrated into the dev branch and that integration should soon start taking place.
-5. **Next Meeting **<br>
+5. **Next Meeting**<br>
 	- 20 May 2026 (standup) <br>
 
 ## Minutes of the Meeting (Industry mentors)
@@ -28,11 +60,11 @@
 	Date: 18/05/2026 <br>
 	Time: 14:00 <br>
 	Location: Colabs <br>
-2. **Attendees **<br>
+2. **Attendees**<br>
 	FiveGuys (all members present); Michael Horwitz; Gilles Teuwen  <br>
-3. **Apologies **<br>
+3. **Apologies**<br>
 	None <br>
-4. **Discussion summary **<br>
+4. **Discussion summary**<br>
 	- Technical progress updates and architectural guidance facilitate finalizing the primary vertical slice for the upcoming demo.
 	- The team decided to implement the Remote Procedure Call (RPC) pattern for managing event-driven dependencies that require request-response feedback.
 	- Backend services and Outlook add-ins are deployed. Unit testing for account services is currently underway.
@@ -47,7 +79,7 @@
 (iv) Nico has the Outlook add-in working on the web version of Outlook and is currently resolving mobile manifest issues. Frikkie and Nico have completed extensive Figma wireframes and design work, with plans to begin React development after upcoming tests to ensure backend-to-frontend endpoint integration. 
 (v) Michael and Gilles emphasize that for the demo scheduled for next Friday, the team should prioritize a functional "vertical" slice of the system rather than focusing solely on design polish. They highlight that demonstrating a working use case is more valuable for this stage than having multiple unfinished components. Gilles strongly advises the team to implement continuous deployment immediately. He notes that identifying and fixing individual deployment errors as they occur is significantly more efficient than attempting to resolve a large stack of integration issues at the end of the project. Gilles explains the technical distinction between HTTP and event-driven systems, noting that event-driven architectures do not provide request-response behavior by default. He recommends that the team use Remote Procedure Calls for operations requiring confirmation—such as user creation—while confirming that standard publish-subscribe patterns are appropriate for "fire-and-forget" events like XP updates or general email notifications.
 (vi) Michael intends to coordinate with the DevOps team regarding the DNS records. Additionally, they instruct the team to test SSH access to the server using port 24822 to verify VPN requirements. Gilles suggests that the team utilize the GitHub Container Registry for Docker builds, as the project repository is public.
-5. **Next Meeting **<br>
+5. **Next Meeting**<br>
 	- 18 May 2026 (standup) <br>
 
 ## Minutes of the Meeting (internal)
@@ -59,11 +91,11 @@
 	Date: 11/05/2026 <br>
 	Time: 14:00 <br>
 	Location: Chemistry 2-1 (Orbital) <br>
-2. **Attendees **<br>
+2. **Attendees**<br>
 	FiveGuys (all members present) <br>
-3. **Apologies **<br>
+3. **Apologies**<br>
 	None. <br>
-4. **Discussion summary **<br>
+4. **Discussion summary**<br>
 	- Frikkie + Nico: Display and discuss wireframes (Figma) currently available, and features to be added on selected frames.
 	- Nico mentioned certain difficulties conntected to the insert of the "Report Phishing" add-in in Outlook - specifically across the different
           platforms. It was decided to use the web-based version for Demo 1 as this is currently working.
@@ -75,7 +107,7 @@
 	- Darius: Succeeded in the setting up of the env file (also mentioned that there will be several adjustments/versions) in the future. He also has 
           succeeded in the setup of Docker (template), and that the Mail Service is currently being set up.
         - All of the above features mentioned is in relation to the specific use cases that is to be implemented for Demo 1.
-5. **Next Meeting **<br>
+5. **Next Meeting**<br>
 	- 14 May 2026 (Catchup with Industry Mentors) <br>
 
 ## Minutes of the Meeting (internal) 
@@ -87,9 +119,9 @@
 	Date: 11/05/2026 <br>
 	Time: 13:30 <br>
 	Location: Chemistry 2-1 (Orbital) <br>
-2. **Attendees **<br>
+2. **Attendees**<br>
 	FiveGuys (all members present) <br>
-3. **Apologies **<br>
+3. **Apologies**<br>
 	None. <br>
 4. **Discussion summary** <br>
 	- Discussion of branching strategy – use parentheses to indicate source for branching.
@@ -112,9 +144,9 @@
 	Date: 10/05/2026 <br>
 	Time: 13:00 <br>
 	Location: Online (Google Meets) <br>
-2. **Attendees **<br>
+2. **Attendees**<br>
 	FiveGuys (all members present) <br>
-3. **Apologies **<br>
+3. **Apologies**<br>
 	None. <br>
 4.** Discussion summary** <br>
 	- Josua indicated that he is busy setting up the CI/CD pipeline for the repository. All pull requests to dev and main branches will undergo CI/CD testing. Discussion of the layout/structure, as well as the API Gateway that is set up for API development.
@@ -136,9 +168,9 @@
 	Date: 02/05/2026 <br>
 	Time: 13:00 <br>
 	Location: Online (Discord) <br>
-2. **Attendees **<br>
+2. **Attendees**<br>
 	FiveGuys (all members present) <br>
-3. **Apologies **<br>
+3. **Apologies**<br>
 	None. <br>
 4. **Discussion summary** <br>
     - Each member presented research topics assigned to them (Github project board) in the following order:
@@ -165,9 +197,9 @@
 	Date: 29/04/2026 <br>
 	Time: 11:00 <br>
 	Location: Online (Google Meets) <br>
-2. **Attendees **<br>
+2. **Attendees**<br>
 	FiveGuys (all members present); Michael Horwitz <br>
-3. **Apologies **<br>
+3. **Apologies**<br>
 	None. <br>
 4. **Discussion summary** <br>
     - Michael opened the meeting to catch up, review functional requirements and architecture, and plan for Demo 1, including bi-weekly meeting schedules.
@@ -203,11 +235,11 @@
 	Date: 23/04/202 <br>
 	Time: 15:00 <br>
 	Location: Regus, Lynnwood Bridge (In-person) <br>
-2. **Attendees **<br>
+2. **Attendees**<br>
 	FiveGuys (all members present); Mark Botros; Inge Odendaal <br>
 3. **Apologies **<br>
 	None. <br>
-4. **Discussion summary **<br>
+4. **Discussion summary**<br>
 	- Project stakeholders were introduced (Tyto, DNS)
     - Team FiveGuys was introduced
     - Mark stated:
