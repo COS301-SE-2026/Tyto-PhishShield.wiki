@@ -2,7 +2,7 @@
 1. **Meeting Details** <br>
 	Project Name: Tyto-PhishShield <br>
 	Client: Tyto/DNS <br>
-	Meeting Number:  <br>
+	Meeting Number: 11 <br>
 	Meeting Type: Sprint planning meeting <br>
 	Date: 26/05/2026 <br>
 	Time: 12:30 <br>
@@ -21,14 +21,57 @@
 	- Josua explained how one can just make API-gateway endpoints without implementing them currently so that the frontend and backend developers can just have an idea on all the data needed for the frontend.
 	- Josua also said he will begin setting up new services and do research for the event system. He will also continue working on the docker files to make sure that the containers are secure as well as looking into deploying the current accounts service so that CD can begin to be setup.
 	- At the end of the meeting Darius and Josua spoke on some potential questions that can be asked with the industry mentors on how to have a proper CD line and project file management.
-
 5. **Next Meeting**<br>
 	- 27 May 2026 (standup) <br>
 
-## Minutes of the Meeting
+## Minutes of the Meeting (Industry Mentors; Academic Mentor)
+1. **Meeting Details** <br>
+	Project Name: Tyto-PhishShield <br>
+	Client: Tyto/DNS <br>
+	Meeting Number: 10 <br>
+	Meeting Type: Follow up meeting <br>
+	Date: 20/05/2026 <br>
+	Time: 12:30 <br>
+	Location: Orbital (Chemistry 2-1) <br>
+2. **Attendees**<br>
+	FiveGuys (all members present); Martin xx; Gilles Leuwin; Avinash Singh <br>
+3. **Apologies**<br>
+	None. <br>
+4. **Discussion summary**<br>
+	- The purpose of this meeting was for the team to refine their demo strategy and technical presentation where specific approaches such as the inclusion of user story narratives. 
+	- The team demonstrated the preliminary implementation of a microservices architecture using Docker and an Application Programming Interface (API) gateway. They established a sandwich testing methodology with an acceptable coverage across the integrated tool stack.
+	- The focus of Demo 1 would be more on the documentation side, while also monitoring general system progress. In terms of the documentation, specifics mentioned included: the Github repo - documentation loaded, a link to the Wiki and integrated README's, link to use cases and other specification documents, user stories, and test cases.
+	- Avinash mentioned that he is in general satisfied with the progress made. He advised on also looking at the non-functional requirements (i.e. that more needs to be done on this end; in addition to each requirement we would need some sort of metric to measure how "usable" the feature/system is. We need to make a decision on which "tools" to use, and which metrics would be appropriate.
+	- Avinash also required clarification on the use of the queue in the Architecture Diagram; it decided that renaming it to accounts events queue for clarity would be better.
+	- Design specifications: Avinash advised the inclusion of pictures of actual colours, the cards, modals, toasts, etc. used in the frontend to feature in the documentation. This then needs to be linked in md formmat on Github.
+        - Nico then proceeded to demonstrate parts of the system fuctionality.
+        - The group proceeded to do a mock presentation using prepared pptx slides and a live demo of what currently was available in order to receive feedback for Demo 1 (Friday, 22 May 2026).
+        - The industry mentors and academic mentor were all satisfied with what the group had to present at the moment and advised on specifics to improve during Demo 1. Gilles indicated that as an important point, the team will need to clearly distinguish between mocked and functional data and outline planned future features during the demo to properly manage marker expectations. Complete rehearsals were also suggested to help improve the flow and instill more confidence of the speakers. We would also need to provide a technical explanation for the specific use of Jest and Vitest in the development stack. The latest working version would also need to be merged to the main branch as soon as possible. The use of user stories to demonstrate how the system components fit together cohesively according to the user that uses is was also recommended.
+5. **Next Meeting**<br>
+	- 26 May 2026 (internal) <br>
 
-## Minutes of the Meeting
-
+## Minutes of the Meeting (internal)
+1. **Meeting Details** <br>
+	Project Name: Tyto-PhishShield <br>
+	Client: Tyto/DNS <br>
+	Meeting Number: 09 <br>
+	Meeting Type: Follow up meeting <br>
+	Date: 20/05/2026 <br>
+	Time: 12:30 <br>
+	Location: Orbital (Chemistry 2-1) <br>
+2. **Attendees**<br>
+	FiveGuys (all members present) <br>
+3. **Apologies**<br>
+	None. <br>
+4. **Discussion summary**<br>
+	- Darius indicated in order to complete a core use case, he requires a fage on the front end that would enable a user (later only an admin) to create and send an email (as an existing draft) to start a campaign. He also indicated that the endpoints need to exist for the requests that would need to be made (POST, GET). 
+	- Darius also indicated that we would need to implement the ability to view users' XP live as the user successfully reports an email as spam, such that the XP update feature is dynamic and not based on mock data. We also would need some sort of notification feature.
+	- Josua worked on finalizing any outstanding documentation required for Demo 1 (this included an updated Architecture diagram, migration of sprint-related documents to the repository's Wiki page, etc.).
+	- Nico indicated that he needs to work on adding Darius' custom add-in notifications with XP updates related to when a user successfully flags an email as spam. He also had success with the Outlook add-in (along with isolated testing that also works). He then said he will continue to work on viewing individual user XP from the frontend side - where it should update dynamically as updates occur.
+	- Heindrich assisted with issues related to the integration of front-end and back-end.
+	- Frikkie finalised the addition of missing front-end pages, and then also helped with the front-end and back-end integration specifically for registration and login.
+5. **Next Meeting**<br>
+	- 21 May 2026 (Industry mentor; Academic mentor) <br>
 
 ## Minutes of the Meeting (internal)
 1. **Meeting Details** <br>
