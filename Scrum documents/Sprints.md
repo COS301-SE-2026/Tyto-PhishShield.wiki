@@ -16,11 +16,11 @@ Use cases to implement: UC-1, UC-6, UC-10 (UC-13) <br>
 # Sprint 2
 Dates: 25 May 2026 - 5 June 2026
 
-|      25/05      |            26/05            |         27/05          |              28/05              |         29/05          |            01/06            |           02/06           |         03/06          |               04/06                |        05/06         |      |
-| :-------------: | :-------------------------: | :--------------------: | :-----------------------------: | :--------------------: | :-------------------------: | :-----------------------: | :--------------------: | :--------------------------------: | :------------------: | ---- |
-| Sprint Planning |  Send details of work done  |                        |    Send details of work done    |                        |  Integrate current system   | Send details of work done |                        | Demonstrate new updates to clients |   Integrate sprint   |      |
-|                 | Team meeting @14:30 - 15:30 | 15 min Stand up @14:00 | Industry meeting @13:30 - 14:30 | 15 min Stand up @13:00 | Team meeting @13:30 - 14:30 |                           | 15 min Stand up @14:00 |  Industry meeting @13:30 - 14:30   | Sprint Retrospective |      |
-|                 |        Dev + testing        |     Dev + testing      |          Dev + testing          |     Dev + testing      |        Dev + testing        |       Dev + testing       |     Dev + testing      |           Dev + testing            |                      | <br> |
+|      25/05      |            26/05            |           27/05           |           28/05           |           29/05           |             01/06             |           02/06           |           03/06           |           04/06           |              05/06               |
+| :-------------: | :-------------------------: | :-----------------------: | :-----------------------: | :-----------------------: | :---------------------------: | :-----------------------: | :-----------------------: | :-----------------------: | :------------------------------: |
+| Sprint Planning |  Send details of work done  | Send details of work done | Send details of work done | Send details of work done |   Integrate current system    | Send details of work done | Send details of work done | Send details of work done |         Integrate sprint         |
+|                 | Team meeting @14:30 - 15:30 |                           |                           |                           | Lecturer meeting @17:00-17:30 |                           |                           |                           | Integration meeting @15:00-16:00 |
+|                 |        Dev + testing        |       Dev + testing       |       Dev + testing       |       Dev + testing       |         Dev + testing         |       Dev + testing       |       Dev + testing       |       Dev + testing       |       Sprint Retrospective       |
 
 Use cases to implement: UC-6, UC-8, UC-9, UC-10 <br>
  <br>
