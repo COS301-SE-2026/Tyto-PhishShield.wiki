@@ -39,3 +39,35 @@ Start deploying to the main server. <br>
 (Accounts service) Major: Heindrich, Minor: Josua <br>
 (Frontend website) Major: Frikkie, Minor: Nico <br>
 (DevOps) Major: Josua, Minor: Darius <br>
+
+# Sprint 3
+Dates: 9 June 2026 - 19 June 2026
+
+|     |            09/06            |           10/06           |           11/06           |           12/05           |             15/06             |           16/06           |           17/06           |           18/06           |              19/06               |
+| :-: | :-------------------------: | :-----------------------: | :-----------------------: | :-----------------------: | :---------------------------: | :-----------------------: | :-----------------------: | :-----------------------: | :------------------------------: |
+|     |       Sprint planning       | Send details of work done | Send details of work done | Send details of work done |   Integrate current system    | Send details of work done | Send details of work done | Send details of work done |         Integrate sprint         |
+|     | Team meeting @10:30 - 11:30 |                           |                           |                           | Lecturer meeting @17:00-17:30 |                           |                           |                           | Integration meeting @15:00-16:00 |
+|     |        Dev + testing        |       Dev + testing       |       Dev + testing       |       Dev + testing       |         Dev + testing         |       Dev + testing       |       Dev + testing       |       Dev + testing       |       Sprint Retrospective       |
+
+Use cases to implement:  <br>
+Implement batch mailing
+
+Implement XP service
+
+Integration for scheduling mailing
+
+Begin adding SSO Microsoft auth token
+
+Fix light mode and quiz things
+
+Merge dev into frontend OTP branch
+
+Design frontend leaderboard
+
+Updates to accounts
+
+Work on report service
+
+Add education service
+
+Add analytics service
