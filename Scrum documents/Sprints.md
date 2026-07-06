@@ -71,3 +71,20 @@ Work on report service
 Add education service
 
 Add analytics service
+# Sprint 4
+Dates: 22 June 2026 - 3 July 2026
+
+|      22/06      |           23/06           |           24/06           |           25/05           |           26/05           |             29/06             |           30/06           |           01/07           |             02/07             |              03/07               |
+| :-------------: | :-----------------------: | :-----------------------: | :-----------------------: | :-----------------------: | :---------------------------: | :-----------------------: | :-----------------------: | :---------------------------: | :------------------------------: |
+| Sprint planning | Send details of work done | Send details of work done | Send details of work done | Send details of work done |   Integrate current system    | Send details of work done | Send details of work done |   Send details of work done   |         Integrate sprint         |
+|                 |                           |                           |                           |                           | Lecturer meeting @13:00-13:30 |                           |                           | Industry meeting @13:45-14:45 | Integration meeting @15:00-16:00 |
+|  Dev + testing  |       Dev + testing       |       Dev + testing       |       Dev + testing       |       Dev + testing       |         Dev + testing         |       Dev + testing       |       Dev + testing       |         Dev + testing         |       Sprint Retrospective       |
+
+Use cases to implement:  <br>
+Work on SSO token
+
+Design Frontend leaderboard
+
+Implement Education service
+
+Complete end-to-end testing with mailing service
