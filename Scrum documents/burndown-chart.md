@@ -101,8 +101,8 @@ xychart-beta
     x-axis ["08/06", "09/06", "10/06", "11/06", "12/06", "15/06", "17/06", "18/06", "19/06"]
     y-axis "Points Remaining" 0 --> 35
 
-    line "Ideal" [35, 30.5, 26, 21.5, 17, 12.5, 8, 3.5, 0]
-    line "Actual" [35, 30, 30, 25, 20, 15, 10, 5, 0]
+    line "Ideal" [0]
+    line "Actual" [0]
 ```
 
 ## Completed Work
