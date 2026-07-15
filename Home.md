@@ -22,6 +22,7 @@
 ## Frontend Documentation
 - [[Frontend Account Service and Auth Integration]]
 - [[Frontend Integration Guide ‐ Report Service]]
+- [[Frontend Integration Guide – Education Service]]
 
 ## How to use Tyto-PhishShield
 [Quick set up](https://github.com/COS301-SE-2026/Tyto-PhishShield/blob/main/docs/setup-instructions/README.md)
