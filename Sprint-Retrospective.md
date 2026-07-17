@@ -6,14 +6,14 @@
 
 | What worked well? | What could be improved? | What will we commit to doing in the next sprint? |
 | ----------------- | ----------------------- | ------------------------------------------------ |
-|                   |                         |                                                  |
+| Having a list of things to do for the sprint written out on the sprint wiki helped to keep focused on what we need to get done.                  | Work progress was slow since everyone is getting ready for exams. We can improve on just focusing on smaller tasks instead of trying to tackle big tasks.                         | In the next sprint we will focus on completing what could not be completed this sprint and start adding services for the new features for future sprints.                 | 
 # Sprint 3
 
 | What worked well? | What could be improved? | What will we commit to doing in the next sprint? |
 | ----------------- | ----------------------- | ------------------------------------------------ |
-|                   |                         |                                                  |
+| Focusing on completing use cases in this sprint worked well to complete the services that are in development. | We can improve on communication to keep everyone updated on each area that each team member is working on to be able to track team progress on the system. | In the next sprint we will be taking more of a break and work slowly on current features in development. |
 # Sprint 4
 
 | What worked well? | What could be improved? | What will we commit to doing in the next sprint? |
 | ----------------- | ----------------------- | ------------------------------------------------ |
-|                   |                         |                                                  |
+| Working slowly while on break worked well to keep some progress on our system going. | We can begin improving our velocity now by spending more time on the project in future sprints. | We will commit to integrating the system as a whole in the next two sprints making sure that the system is ready for demo 2. |
