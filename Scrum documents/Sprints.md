@@ -74,7 +74,7 @@ Add analytics service
 # Sprint 4
 Dates: 22 June 2026 - 3 July 2026
 
-|      22/06      |           23/06           |           24/06           |           25/05           |           26/05           |             29/06             |           30/06           |           01/07           |             02/07             |              03/07               |
+|      22/06      |           23/06           |           24/06           |           25/06           |           26/06           |             29/06             |           30/06           |           01/07           |             02/07             |              03/07               |
 | :-------------: | :-----------------------: | :-----------------------: | :-----------------------: | :-----------------------: | :---------------------------: | :-----------------------: | :-----------------------: | :---------------------------: | :------------------------------: |
 | Sprint planning | Send details of work done | Send details of work done | Send details of work done | Send details of work done |   Integrate current system    | Send details of work done | Send details of work done |   Send details of work done   |         Integrate sprint         |
 |                 |                           |                           |                           |                           | Lecturer meeting @13:00-13:30 |                           |                           | Industry meeting @13:45-14:45 | Integration meeting @15:00-16:00 |
@@ -88,3 +88,28 @@ Design Frontend leaderboard
 Implement Education service
 
 Complete end-to-end testing with mailing service
+
+# Sprint 5
+Dates: 6 July 2026 - 17 July 2026
+
+|      06/07      |           07/07           |           08/07           |           09/07           |           10/07           |           13/07           |           14/07           |           15/07           |           16/07           |        17/07         |
+| :-------------: | :-----------------------: | :-----------------------: | :-----------------------: | :-----------------------: | :-----------------------: | :-----------------------: | :-----------------------: | :-----------------------: | :------------------: |
+| Sprint planning | Send details of work done | Send details of work done | Send details of work done | Send details of work done | Send details of work done | Send details of work done | Send details of work done | Send details of work done |   Integrate sprint   |
+|                 |                           |                           |                           |                           |                           |                           |                           |                           |                      |
+|  Dev + testing  |       Dev + testing       |       Dev + testing       |       Dev + testing       |       Dev + testing       |       Dev + testing       |       Dev + testing       |       Dev + testing       |       Dev + testing       | Sprint Retrospective |
+
+ <br>
+
+
+# Sprint 6
+Dates: 20 July 2026 - 31 July 2026
+
+|               20/07                |           21/07           |           22/07           |     23/07     |                          24/07                          |     27/07     |           28/07           |           29/07           |             30/07             |        31/07         |
+| :--------------------------------: | :-----------------------: | :-----------------------: | :-----------: | :-----------------------------------------------------: | :-----------: | :-----------------------: | :-----------------------: | :---------------------------: | :------------------: |
+|          Sprint planning           | Send details of work done | Send details of work done | Merge to Main |                    Integrate System                     |               | Send details of work done | Send details of work done |           Mock Demo           |       Demo day       |
+| Internal team meeting @10:30-11:30 |                           |                           |               | Industry meeting @9am<br> Lecturer meeting @12:30-13:00 |               |                           |                           | Industry meeting @13:45-14:45 |                      |
+|           Dev + testing            |       Dev + testing       |       Dev + testing       | Dev + testing |                      Dev + testing                      | Dev + testing |       Dev + testing       |       Dev + testing       |         Prep for demo         | Sprint Retrospective |
+
+Get the following working 100%:<br>
+End-to-End campaign creation, End-to-End education material creation, display live XP on leaderboard and for personal user dashboard, the OTP and verification system.<br>
+Complete all documentation: SRS, SAS, User manual, Code standards, testing policy.
