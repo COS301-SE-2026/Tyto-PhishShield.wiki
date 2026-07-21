@@ -18,7 +18,7 @@
 - [[Backend Accounts Service Guide]]
 - [[Auth0 Reference Guide]]
 - [[Backend API‐Gateway Guide]]
-- [[Backend Websocket Guide]]
+- [[Backend WebSocket Guide]]
 
 ## Frontend Documentation
 - [[Frontend Account Service and Auth Integration]]
