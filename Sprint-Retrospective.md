@@ -14,6 +14,16 @@
 | Focusing on completing use cases in this sprint worked well to complete the services that are in development. | We can improve on communication to keep everyone updated on each area that each team member is working on to be able to track team progress on the system. | In the next sprint we will be taking more of a break and work slowly on current features in development. |
 # Sprint 4
 
+| What worked well?                                                                    | What could be improved?                                                                         | What will we commit to doing in the next sprint?                                                                             |
+| ------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| Working slowly while on break worked well to keep some progress on our system going. | We can begin improving our velocity now by spending more time on the project in future sprints. | We will commit to integrating the system as a whole in the next two sprints making sure that the system is ready for demo 2. |
+# Sprint 5
+
+| What worked well? | What could be improved?                | What will we commit to doing in the next sprint?                                                     |
+| ----------------- | -------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| Began integrating | Integration communication can improve. | We will begin working more together when back from vacation which will improve integration velocity. |
+# Sprint 6
+
 | What worked well? | What could be improved? | What will we commit to doing in the next sprint? |
 | ----------------- | ----------------------- | ------------------------------------------------ |
-| Working slowly while on break worked well to keep some progress on our system going. | We can begin improving our velocity now by spending more time on the project in future sprints. | We will commit to integrating the system as a whole in the next two sprints making sure that the system is ready for demo 2. |
+|                   |                         |                                                  |

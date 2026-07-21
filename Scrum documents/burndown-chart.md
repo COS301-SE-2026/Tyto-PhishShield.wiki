@@ -91,14 +91,66 @@ Fixed frontend design issues
 # Sprint 4 Summary
 
 ## Goal
+Work on SSO token, Design Frontend leaderboard, Implement Education service
+
+## Burndown
+
+```mermaid
+xychart-beta
+    title "Sprint 4 Burndown"
+    x-axis ["22/06", "23/06", "24/06", "25/06", "26/06", "29/06", "30/06", "01/07", "02/07", "03/07"]
+    y-axis "Points Remaining" 0 --> 20
+
+    line "Ideal" [20, 18, 16, 14, 12, 10, 8, 6, 4, 2, 0]
+    line "Actual" [20, 15, 15, 15, 10, 10, 5, 5, 0, 0]
+```
+
+## Completed Work
+Added reliable testing for sending emails<br>
+Fixed table synchronization<br>
+Updated main Readme<br>
+Created initial leaderboard page<br>
+## Metrics
+
+| Metric   | Value | Unit   |
+| -------- | ----- | ------ |
+| Velocity | 4     | issues |
+# Sprint 5 Summary
+
+## Goal
+Being integrating
+
+## Burndown
+
+```mermaid
+xychart-beta
+    title "Sprint 4 Burndown"
+    x-axis ["06/07", "07/07", "08/07", "09/07", "10/07", "13/07", "14/07", "15/07", "16/07", "17/07"]
+    y-axis "Points Remaining" 0 --> 50
+
+    line "Ideal" [50, 45, 40, 35, 30, 25, 20, 15, 10, 5, 0]
+    line "Actual" [50, 45, 45, 35, 35, 25, 20, 20, 15, 5, 0]
+```
+
+## Completed Work
+Batch email integration, updated documentation, added security, permanently deploy dev system, add logs, set up unit tests, added user syncing.
+
+## Metrics
+
+| Metric   | Value | Unit   |
+| -------- | ----- | ------ |
+| Velocity | 10    | issues |
+# Sprint 6 Summary
+
+## Goal
 
 
 ## Burndown
 
 ```mermaid
 xychart-beta
-    title "Sprint 3 Burndown"
-    x-axis ["08/06", "09/06", "10/06", "11/06", "12/06", "15/06", "17/06", "18/06", "19/06"]
+    title "Sprint 4 Burndown"
+    x-axis ["20/07", "21/07", "22/07", "23/07", "24/07", "27/07", "28/07", "29/07", "30/07", "31/07"]
     y-axis "Points Remaining" 0 --> 35
 
     line "Ideal" [0]
