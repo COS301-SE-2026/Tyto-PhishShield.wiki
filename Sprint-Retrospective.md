@@ -21,7 +21,7 @@
 
 | What worked well? | What could be improved?                | What will we commit to doing in the next sprint?                                                     |
 | ----------------- | -------------------------------------- | ---------------------------------------------------------------------------------------------------- |
-| Began integrating | Integration communication can improve. | We will begin working more together when back from vacation which will improve integration velocity. |
+| Began integrating and connected all the services with the events using Rabbit | Integration communication can improve. Testing policy can be improved.| We will begin working more together when back from vacation which will improve integration velocity. |
 # Sprint 6
 
 | What worked well? | What could be improved? | What will we commit to doing in the next sprint? |
