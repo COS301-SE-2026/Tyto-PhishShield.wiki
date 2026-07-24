@@ -112,4 +112,33 @@ Dates: 20 July 2026 - 31 July 2026
 
 Get the following working 100%:<br>
 End-to-End campaign creation, End-to-End education material creation, display live XP on leaderboard and for personal user dashboard, the OTP and verification system.<br>
-Complete all documentation: SRS, SAS, User manual, Code standards, testing policy.
+Complete all documentation: SRS, SAS, User manual, Code standards, testing policy, Updated Brand Style Guide.
+
+## Specific steps to Demo 2:
+### Documentation
+SAS - Josua<br>
+Coding standards - Heindrich<br>
+Testing policy - Darius <br>
+Brand style guide - Nico <br>
+User manual + Help menu (fronend) - Frikkie<br>
+### Accounts:
+Josua:<br>
+Move OTP tracking to an array instead of DB<br>
+Track user verified devices from OTP<br>
+Ensure user checking with Auth0 and not DB<br>
+Add DB - Auth0 syncing<br>
+Heindrich:<br>
+Return user details with authMe endpoint<br>
+Add Departments to DB<br>
+### Education integration
+Nico + Heindrich:<br>
+Add questions<br>
+Get history<br>
+Get personal assignments<br>
+Submit answers<br>
+Get all assignments (Admin)<br>
+Give assignment<br>
+### XP integration
+Frikkie + Darius:<br>
+Connect websocket for personal xp properly<br>
+Connect websocket/use http for leaderboard<br>
