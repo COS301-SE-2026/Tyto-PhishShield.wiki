@@ -28,3 +28,4 @@
 ## How to use Tyto-PhishShield
 [Quick set up](https://github.com/COS301-SE-2026/Tyto-PhishShield/blob/main/docs/setup-instructions/README.md)
 > Setup and usage guide coming soon.
+- [[Help Centre Guide]]
