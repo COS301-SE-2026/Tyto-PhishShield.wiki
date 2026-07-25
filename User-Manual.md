@@ -4,7 +4,7 @@
 
 PhishShield is a phishing awareness and simulation platform. Employees receive realistic, simulated phishing emails in a safe environment, and then learn to recognise them, which earns them XP for reporting them correctly. This guide explains the processes of creating an account, signing in, finding your way around the website, and what each page does. The hope is that this serves as a detailed manual for anyone using PhishShield for the first time and are unsure of how to use the website and application.
 
-<img width="2188" height="2268" alt="landingpage" src="https://github.com/user-attachments/assets/7f6b6224-7ff2-40ec-8a4b-4b09370628f1" />
+<img width="800" height="829" alt="image" src="https://github.com/user-attachments/assets/5a339713-6dc7-4e85-af1b-45372d4c460e" />
 
 ## Getting Started
 
