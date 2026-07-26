@@ -116,29 +116,36 @@ Complete all documentation: SRS, SAS, User manual, Code standards, testing polic
 
 ## Specific steps to Demo 2:
 ### Documentation
-SAS - Josua<br>
-Coding standards - Heindrich<br>
-Testing policy - Darius <br>
-Brand style guide - Nico <br>
-User manual + Help menu (fronend) - Frikkie<br>
+- [ ] SAS - Josua<br>
+- [ ] Coding standards - Heindrich<br>
+- [ ] Testing policy - Darius <br>
+- [ ] Brand style guide - Nico <br>
+- [ ] User manual + Help menu (fronend) - Frikkie<br>
 ### Accounts:
 Josua:<br>
-Move OTP tracking to an array instead of DB<br>
-Track user verified devices from OTP<br>
-Ensure user checking with Auth0 and not DB<br>
-Add DB - Auth0 syncing<br>
+- [ ] Move OTP tracking to an array instead of DB<br>
+- [ ] Track user verified devices from OTP<br>
+- [ ] Ensure user checking with Auth0 and not DB<br>
+- [ ] Add DB - Auth0 syncing<br>
 Heindrich:<br>
-Return user details with authMe endpoint<br>
-Add Departments to DB<br>
+- [ ] Return user details with authMe endpoint<br>
+- [ ] Add Departments to DB<br>
 ### Education integration
 Nico + Heindrich:<br>
-Add questions<br>
-Get history<br>
-Get personal assignments<br>
-Submit answers<br>
-Get all assignments (Admin)<br>
-Give assignment<br>
+- [ ] Add questions<br>
+- [ ] Get history<br>
+- [ ] Get personal assignments<br>
+- [ ] Submit answers<br>
+- [ ] Get all assignments (Admin)<br>
+- [ ] Give assignment<br>
 ### XP integration
 Frikkie + Darius:<br>
-Connect websocket for personal xp properly<br>
-Connect websocket/use http for leaderboard<br>
+- [ ] Connect websocket for personal xp properly<br>
+- [ ] Connect websocket/use http for leaderboard<br>
+### Testing and CI/CD
+- [ ] Add unit tests to Accounts
+- [ ] Add unit tests to education
+- [ ] Add unit tests to report
+- [ ] Add unit tests to xp
+- [ ] Add CI for integration tests
+- [ ] Add ensure integration tests run on all services
