@@ -26,6 +26,6 @@
 - [[Frontend Integration Guide – Education Service]]
 
 ## How to use Tyto-PhishShield
-[Quick set up](https://github.com/COS301-SE-2026/Tyto-PhishShield/blob/main/docs/setup-instructions/README.md)
-> Setup and usage guide coming soon.
+- [Quick set up](https://github.com/COS301-SE-2026/Tyto-PhishShield/blob/main/docs/setup-instructions/README.md)
+- [[User Manual]]
 - [[Help Centre Guide]]
