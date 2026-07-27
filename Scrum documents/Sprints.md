@@ -123,24 +123,24 @@ Complete all documentation: SRS, SAS, User manual, Code standards, testing polic
 - [ ] User manual + Help menu (fronend) - Frikkie<br>
 ### Accounts:
 Josua:<br>
-- [ ] Move OTP tracking to an array instead of DB<br>
-- [ ] Track user verified devices from OTP<br>
+- [X] Move OTP tracking to an array instead of DB<br>
+- [X] Track user verified devices from OTP<br>
 - [ ] Ensure user checking with Auth0 and not DB<br>
 - [ ] Add DB - Auth0 syncing<br>
 Heindrich:<br>
-- [ ] Return user details with authMe endpoint<br>
-- [ ] Add Departments to DB<br>
+- [X] Return user details with authMe endpoint<br>
+- [X] Add Departments to DB<br>
 ### Education integration
 Nico + Heindrich:<br>
-- [ ] Add questions<br>
-- [ ] Get history<br>
-- [ ] Get personal assignments<br>
-- [ ] Submit answers<br>
-- [ ] Get all assignments (Admin)<br>
-- [ ] Give assignment<br>
+- [X] Add questions<br>
+- [X] Get history<br>
+- [X] Get personal assignments<br>
+- [X] Submit answers<br>
+- [X] Get all assignments (Admin)<br>
+- [X] Give assignment<br>
 ### XP integration
 Frikkie + Darius:<br>
-- [ ] Connect websocket for personal xp properly<br>
+- [X] Connect websocket for personal xp properly<br>
 - [ ] Connect websocket/use http for leaderboard<br>
 ### Testing and CI/CD
 - [ ] Add unit tests to Accounts
