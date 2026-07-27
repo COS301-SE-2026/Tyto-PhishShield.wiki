@@ -1,3 +1,103 @@
+## Minutes of the Meeting (Internal)
+1. **Meeting Details** <br>
+	Project Name: Tyto-PhishShield <br>
+	Client: Tyto/DNS <br>
+	Meeting Number: 15 <br>
+	Meeting Type: Demo 2 planning <br>
+	Date: 27/07/2026 <br>
+	Time: 10:30 <br>
+	Location: Orbital, Chemistry building <br>
+2. **Attendees**<br>
+	FiveGuys (all members present) <br>
+3. **Apologies**<br>
+	None. <br>
+4. **Discussion summary**<br>
+	- Josua confirmed how many of each team members' "to-do" items have been completed.
+        - Darius and Frikkie was tasked with completing the websocket-related live XP updates by having full integration of the frontend and backend. This seems to be completed and functioning. Confirmation followed later the same day with all members present.
+        - Heindrich and Nico was tasked with completing the training service by having full integration of the frontend and backend. This also seems to be completed and functioning properly. 
+        - Josua completed additional documentation according to the guidlines and advice from Avinash from the previous meeting. Each of the other team members also had documentation tasks assigned to them. Each member gave a brief update on the progress of updating the documentation. The majority confirmed completion by Wednesday.
+        - Heindrich also completed an upgrade of user-related details saved upon registration for use in the website.
+        - It was mentioned that a set of slides is still to be set up for Demo 2.
+5. **Next Meeting**<br>
+	- 30 July (Industry mentors and Demo 2 mock presentation) <br>
+---
+## Minutes of the Meeting (Industry mentors; Academic mentor)
+1. **Meeting Details** <br>
+	Project Name: Tyto-PhishShield <br>
+	Client: Tyto/DNS <br>
+	Meeting Number: 14 <br>
+	Meeting Type: Capstone project demonstration to Industry mentors and clients <br>
+	Date: 24/07/2026 <br>
+	Time: 09:30 <br>
+	Location: COZA house, Midrand (in-person) <br>
+2. **Attendees**<br>
+	FiveGuys (all members present); Michael Horwitz; Gilles Teuwen; Mark Botros; Inge Odendaal; DNS staff; Avinash Singh (online). <br>
+3. **Apologies**<br>
+	None. <br>
+4. **Discussion summary**<br>
+	- The purpose of the meeting was to demonstrate the latest progress of the PhishShield platform and receive technical feedback from the industry mentors in preparation for the final stages of the Capstone project.
+        - The team presented the project vision as an enterprise human-risk management platform that combines phishing simulations, employee awareness training and gamification to improve organisational cybersecurity. A live demonstration showcased campaign management, phishing email reporting through the Outlook add-in, administrator functionality and the current analytics dashboard.
+        - The Outlook add-in was demonstrated, allowing users to report suspicious emails directly from Outlook. The team explained the planned deployment process together with the use of webhooks and event-driven communication to monitor user interactions throughout phishing campaigns.
+        - A discussion followed regarding the business value of the analytics service. The mentors indicated that the analytics dashboard should become one of the primary features of the platform by providing organisations with measurable statistics, including the number of users who ignore, open, click, reply to or correctly report phishing emails. Additional analytics should allow administrators to identify departments or individuals requiring additional awareness training over time.
+        - The team discussed the current gamification system based on experience points and leaderboards. Although concerns were raised that competitive elements may encourage undesirable behaviour in a corporate environment, it was agreed that gamification remains an appropriate feature for the Capstone project as it demonstrates additional system functionality and educational value.
+        - The workflow for incorrectly reported emails was discussed in detail. The mentors recommended that users who repeatedly submit false reports should be assigned additional educational exercises or quizzes before recovering lost experience points. This would reinforce positive user behaviour while maintaining the educational focus of the platform.
+        - Further discussion focused on the practical business value of the system. Rather than simply classifying emails as phishing or legitimate, all reported emails should be retained as auditable units of work, allowing organisations to investigate reports, close the feedback loop and distribute internal security bulletins where appropriate.
+        - The mentors strongly recommended implementing realistic phishing simulations through controlled email spoofing. It was agreed that spoofing trusted internal users, such as managers or executives, would better simulate real-world phishing attacks provided that organisations explicitly authorise this functionality. Administrators should therefore be able to configure approved spoofed sender addresses within defined organisational policies.
+        - Josua presented the overall microservices architecture, including the API Gateway, RabbitMQ event-driven communication, WebSocket updates, Docker containerisation and the continuous integration and deployment pipeline. The mentors were satisfied with the architectural approach and encouraged the team to continue improving deployment stability and documentation.
+        - The meeting concluded with discussion of the remaining work before the final demonstration. The team agreed to focus on completing the campaign microservice, simulation service, Outlook add-in deployment, analytics improvements, spoofing functionality and restoration of the staging environment. Note that not all of this before Demo 2.
+        - In the online meeting (separately with Avinash Singh) Josua proceeded to take Avinash through the latest version of the Software Requirements Specification and supporting documentation to confirm that the overall structure and level of detail were progressing in the correct direction. Minor suggestions regarding the organisation of the documentation were discussed. Frikkie requested clarification regarding the expected scope of the "Help Centre" listed within the project specification. Avinash explained that the feature should provide an integrated help resource for users through documentation and guidance within the application (with associated screenshots in the User Manual). Avinash commented that the overall implementation progress remained satisfactory. However, he noted that the project documentation was beginning to fall behind the implementation and advised the team to prioritise updating the SRS, design documentation and supporting GitHub documentation during the following week in preparation for Demo 2.
+5. **Next Meeting**<br>
+	- 27 July 2026 (Internal) <br>
+---
+## Minutes of the Meeting (Internal)
+1. **Meeting Details** <br>
+	Project Name: Tyto-PhishShield <br>
+	Client: Tyto/DNS <br>
+	Meeting Number: 13 <br>
+	Meeting Type: Sprint planning and catch-up <br>
+	Date: 20/07/2026 <br>
+	Time: 12:30 <br>
+	Location: in-person <br>
+2. **Attendees**<br>
+	FiveGuys (all members present) <br>
+3. **Apologies**<br>
+	None. <br>
+4. **Discussion summary**<br>
+	- Josua opened the meeting by outlining the objectives for the final development sprint before Demo 2. The primary focus would shift from implementing additional functionality towards refining the existing system, improving stability and completing deployment tasks.
+        - Darius indicated that he would complete the campaign microservice and continue refining the mailing workflow. He would also assist with integrating the simulation service where required.
+        - Nico reported that the Outlook add-in was functioning well and would focus on final deployment together with improvements to the administrator dashboard and campaign management interface (with Darius).
+        - Heindrich stated that he would continue improving communication between services, complete outstanding backend integrations and assist with testing of event-driven functionality between the various microservices.
+        - Frikkie indicated that he would complete the remaining frontend integration work, improve the Leaderboard page and ensure that all API gateway endpoints were correctly connected to the user interface. Additional effort would also be spent improving the overall consistency and responsiveness of the frontend.
+        - Josua discussed preparations for Demo 2, including presentation structure, system architecture explanations and ensuring that documentation reflected the final implementation. The team agreed that the demonstration should emphasise the overall workflow from campaign creation through phishing simulation, reporting, leaderboard checking and user training.
+        - The group also agreed that final testing should prioritise realistic end-to-end scenarios and that all major services should be deployed to the staging environment before the industry mentor meeting.
+5. **Next Meeting**<br>
+	- 24 July 2026 (Industry mentors, Academic mentor) <br>
+---
+## Minutes of the Meeting (Academic mentor)
+1. **Meeting Details** <br>
+	Project Name: Tyto-PhishShield <br>
+	Client: Tyto/DNS <br>
+	Meeting Number: 12 <br>
+	Meeting Type: Catch-up <br>
+	Date: 29/06/2026 <br>
+	Time: 12:30 <br>
+	Location: online <br>
+2. **Attendees**<br>
+	FiveGuys (all members present); Avinash Singh <br>
+3. **Apologies**<br>
+	None. <br>
+4. **Discussion summary**<br>
+	- The purpose of the meeting was to review the team's progress since Demo 1 and to discuss the technical direction for the next development sprint.
+        - Josua explained the current integration of the microservices and provided an overview of the deployment pipeline. The authentication, accounts and mailing services were communicating successfully through the API gateway, while additional work remained on several event-driven interactions.
+        - Nico demonstrated the progress made on the frontend together with the Outlook add-in. The user interface had become considerably more dynamic, with live updates replacing several remaining mocked components. Feedback was received on improving the consistency of the user experience across administrator and employee pages.
+        - Darius explained the progress made on the campaign management functionality and the mailing service. Discussion focused on ensuring that campaign creation, scheduling and email delivery remained sufficiently modular to support future expansion.
+        - Heindrich explained improvements to the accounts service and authentication flow, particularly with respect to user roles, permissions and endpoint security. The importance of maintaining clear service boundaries while exposing only the required API endpoints was emphasized.
+        - Frikkie demonstrated the latest frontend integration work, including role-based pages and improved communication with backend services through the API gateway. Minor interface improvements and consistency between components were suggested.
+        - Avinash indicated that the project continued to progress well and that the architectural decisions remained appropriate. He encouraged the team to continue replacing mocked functionality with fully implemented features before the next demonstration and to focus on measurable completion of the remaining functional requirements rather than implementing additional features.
+        - The team also discussed strengthening automated testing and ensuring that documentation remained synchronized with the implementation as development continued.
+5. **Next Meeting**<br>
+	- 20 July 2026 (ongoing recess, internal) <br>
+---
 ## Minutes of the Meeting (internal)
 1. **Meeting Details** <br>
 	Project Name: Tyto-PhishShield <br>
@@ -22,8 +122,8 @@
 	- Josua also said he will begin setting up new services and do research for the event system. He will also continue working on the docker files to make sure that the containers are secure as well as looking into deploying the current accounts service so that CD can begin to be setup.
 	- At the end of the meeting Darius and Josua spoke on some potential questions that can be asked with the industry mentors on how to have a proper CD line and project file management.
 5. **Next Meeting**<br>
-	- 27 May 2026 (standup) <br>
-
+	- TBD (exam season and recess) <br>
+---
 ## Minutes of the Meeting (Industry Mentors; Academic Mentor)
 1. **Meeting Details** <br>
 	Project Name: Tyto-PhishShield <br>
@@ -34,7 +134,7 @@
 	Time: 12:30 <br>
 	Location: Orbital (Chemistry 2-1) <br>
 2. **Attendees**<br>
-	FiveGuys (all members present); Martin xx; Gilles Leuwin; Avinash Singh <br>
+	FiveGuys (all members present); Michael Horwitz; Gilles Leuwin; Avinash Singh <br>
 3. **Apologies**<br>
 	None. <br>
 4. **Discussion summary**<br>
@@ -49,7 +149,7 @@
         - The industry mentors and academic mentor were all satisfied with what the group had to present at the moment and advised on specifics to improve during Demo 1. Gilles indicated that as an important point, the team will need to clearly distinguish between mocked and functional data and outline planned future features during the demo to properly manage marker expectations. Complete rehearsals were also suggested to help improve the flow and instill more confidence of the speakers. We would also need to provide a technical explanation for the specific use of Jest and Vitest in the development stack. The latest working version would also need to be merged to the main branch as soon as possible. The use of user stories to demonstrate how the system components fit together cohesively according to the user that uses is was also recommended.
 5. **Next Meeting**<br>
 	- 26 May 2026 (internal) <br>
-
+---
 ## Minutes of the Meeting (internal)
 1. **Meeting Details** <br>
 	Project Name: Tyto-PhishShield <br>
@@ -72,7 +172,7 @@
 	- Frikkie finalised the addition of missing front-end pages, and then also helped with the front-end and back-end integration specifically for registration and login.
 5. **Next Meeting**<br>
 	- 21 May 2026 (Industry mentor; Academic mentor) <br>
-
+---
 ## Minutes of the Meeting (internal)
 1. **Meeting Details** <br>
 	Project Name: Tyto-PhishShield <br>
@@ -93,7 +193,7 @@
 	- Josua shared that the last weeks work will be soon integrated into the dev branch and that integration should soon start taking place.
 5. **Next Meeting**<br>
 	- 20 May 2026 (standup) <br>
-
+---
 ## Minutes of the Meeting (Industry mentors)
 1. **Meeting Details** <br>
 	Project Name: Tyto-PhishShield <br>
@@ -124,7 +224,7 @@
 (vi) Michael intends to coordinate with the DevOps team regarding the DNS records. Additionally, they instruct the team to test SSH access to the server using port 24822 to verify VPN requirements. Gilles suggests that the team utilize the GitHub Container Registry for Docker builds, as the project repository is public.
 5. **Next Meeting**<br>
 	- 18 May 2026 (standup) <br>
-
+---
 ## Minutes of the Meeting (internal)
 1. **Meeting Details** <br>
 	Project Name: Tyto-PhishShield <br>
@@ -152,7 +252,7 @@
         - All of the above features mentioned is in relation to the specific use cases that is to be implemented for Demo 1.
 5. **Next Meeting**<br>
 	- 14 May 2026 (Catchup with Industry Mentors) <br>
-
+---
 ## Minutes of the Meeting (internal) 
 1. **Meeting Details** <br>
 	Project Name: Tyto-PhishShield <br>
@@ -176,9 +276,8 @@
 	- Josua indicated that we need to try and separate logic and rendering (on the frontend) for testing purposes later.
 5.** Next Meeting** <br>
 	- 13 May 2026 (standup)
-
+---
 ## Minutes of the Meeting (internal)
-
 1.** Meeting Details** <br>
 	Project Name: Tyto-PhishShield <br>
 	Client: Tyto/DNS <br>
@@ -201,8 +300,8 @@
 	- Design and Specifications document – Frikkie and Nico: Finalise and upload.
 5.** Next Meeting** <br>
 	- 11 May 2026 (internal) <br>
+---
 ## Minutes of the Meeting (internal)
-
 1. **Meeting Details** <br>
 	Project Name: Tyto-PhishShield <br>
 	Client: Tyto/DNS <br>
@@ -230,8 +329,8 @@
 5. **Next Meeting** <br>
 	- 11 May 2026 (internal)
 	- 20/21 May 2026 (Industry mentors; to be confirmed) <br>
-
-## Minutes of the Meeting (internal)
+---
+## Minutes of the Meeting (Industry mentors)
 1. **Meeting Details** <br>
 	Project Name: Tyto-PhishShield <br>
 	Client: Tyto/DNS <br>
