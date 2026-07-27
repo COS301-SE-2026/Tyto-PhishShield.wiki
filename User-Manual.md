@@ -2,7 +2,7 @@
 
 ## Overview
 
-PhishShield is a phishing awareness and simulation platform. Employees receive realistic, simulated phishing emails in a safe environment, and then learn to recognise them, which earns them XP for reporting them correctly. This guide explains the processes of creating an account, signing in, finding your way around the website, and what each page does. The hope is that this serves as a detailed manual for anyone using PhishShield for the first time and are unsure of how to use the website and application.
+PhishShield is a phishing awareness and simulation platform. Employees receive realistic, simulated phishing emails in a safe environment, and then learn to recognise them, which earns them XP for reporting them correctly. This guide explains the processes of creating an account, logging in, navigating the website, and a description of what each page does. The hope is that this serves as a detailed manual for anyone using PhishShield for the first time and are unsure of how to use the website/application and its features.
 
 <img width="800" height="829" alt="image" src="https://github.com/user-attachments/assets/5a339713-6dc7-4e85-af1b-45372d4c460e" />
 
@@ -133,12 +133,18 @@ Five tabs: **Profile** (name, email, and your role — role changes need an admi
 
 ### Help Centre
 
-Covered in full in the separate **Help Centre Guide** wiki page — in short, it's a `?`-icon-accessible page with Quick Links, step-by-step Tutorials, and Frequently Asked Questions, open to every role.
+Covered in full in the separate **Help Centre Guide** wiki page. In short, it's a `?`-icon-accessible page with Quick Links, step-by-step Tutorials, and Frequently Asked Questions, open to every role.
 
 <img width="878" height="405" alt="image" src="https://github.com/user-attachments/assets/db972639-5fbb-45e2-b524-2e8af9231dd2" />
 
 ### Your Profile
 
-Reached by clicking your avatar in the top bar. Shows your account details and achievements earned so far.
+Reached by clicking your avatar in the top bar. Shows your account details (name, email, department, role) and a summary of your progress (current XP total, badges or achievements earned, and completed training modules). This is also where you can see your all-time reporting stats, separate from the Leaderboard's view.
 
 <img width="809" height="389" alt="image" src="https://github.com/user-attachments/assets/2a8d8908-98ca-4cb3-86c9-bf09ee54c0a4" />
+
+### Reporting Emails using the Outlook Add-in
+
+PhishShield includes an Outlook add-in that lets you report a suspicious email directly from your inbox. Once installed, a "Report Phishing" button appears in the Outlook ribbon when you have an email open or selected. Clicking it submits the email directly to PhishShield for scoring, awards you XP if it was a simulated campaign email.
+
+<img width="821" height="413" alt="image" src="https://github.com/user-attachments/assets/8b83f57b-7e8f-42b1-a4ad-3d65dcc5e4d6" />
