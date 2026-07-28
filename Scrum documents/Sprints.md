@@ -117,7 +117,7 @@ Complete all documentation: SRS, SAS, User manual, Code standards, testing polic
 ## Specific steps to Demo 2:
 ### Documentation
 - [ ] SAS - Josua<br>
-- [ ] Coding standards - Heindrich<br>
+- [X] Coding standards - Heindrich<br>
 - [ ] Testing policy - Darius <br>
 - [ ] Brand style guide - Nico <br>
 - [ ] User manual + Help menu (fronend) - Frikkie<br>
