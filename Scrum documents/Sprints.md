@@ -116,17 +116,17 @@ Complete all documentation: SRS, SAS, User manual, Code standards, testing polic
 
 ## Specific steps to Demo 2:
 ### Documentation
-- [ ] SAS - Josua<br>
+- [X] SAS - Josua<br>
 - [X] Coding standards - Heindrich<br>
-- [ ] Testing policy - Darius <br>
+- [X] Testing policy - Darius <br>
 - [ ] Brand style guide - Nico <br>
-- [ ] User manual + Help menu (fronend) - Frikkie<br>
+- [X] User manual + Help menu (fronend) - Frikkie<br>
 ### Accounts:
 Josua:<br>
 - [X] Move OTP tracking to an array instead of DB<br>
 - [X] Track user verified devices from OTP<br>
-- [ ] Ensure user checking with Auth0 and not DB<br>
-- [ ] Add DB - Auth0 syncing<br>
+- [X] Ensure user checking with Auth0 and not DB<br>
+- [X] Add DB - Auth0 syncing<br>
 Heindrich:<br>
 - [X] Return user details with authMe endpoint<br>
 - [X] Add Departments to DB<br>
@@ -141,11 +141,11 @@ Nico + Heindrich:<br>
 ### XP integration
 Frikkie + Darius:<br>
 - [X] Connect websocket for personal xp properly<br>
-- [ ] Connect websocket/use http for leaderboard<br>
+- [X] Connect websocket/use http for leaderboard<br>
 ### Testing and CI/CD
-- [ ] Add unit tests to Accounts
-- [ ] Add unit tests to education
-- [ ] Add unit tests to report
-- [ ] Add unit tests to xp
-- [ ] Add CI for integration tests
+- [X] Add unit tests to Accounts
+- [X] Add unit tests to education
+- [X] Add unit tests to report
+- [X] Add unit tests to xp
+- [X] Add CI for integration tests
 - [ ] Add ensure integration tests run on all services
