@@ -119,7 +119,7 @@ Complete all documentation: SRS, SAS, User manual, Code standards, testing polic
 - [X] SAS - Josua<br>
 - [X] Coding standards - Heindrich<br>
 - [X] Testing policy - Darius <br>
-- [ ] Brand style guide - Nico <br>
+- [X] Brand style guide - Nico <br>
 - [X] User manual + Help menu (fronend) - Frikkie<br>
 ### Accounts:
 Josua:<br>
