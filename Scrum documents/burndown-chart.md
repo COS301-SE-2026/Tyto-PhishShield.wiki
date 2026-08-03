@@ -153,7 +153,7 @@ xychart-beta
     x-axis ["20/07", "21/07", "22/07", "23/07", "24/07", "27/07", "28/07", "29/07", "30/07", "31/07"]
     y-axis "Points Remaining" 0 --> 35
 
-    line "Ideal" [0]
+    line "Ideal" [20]
     line "Actual" [0]
 ```
 
