@@ -124,7 +124,7 @@ Being integrating
 
 ```mermaid
 xychart-beta
-    title "Sprint 4 Burndown"
+    title "Sprint 5 Burndown"
     x-axis ["06/07", "07/07", "08/07", "09/07", "10/07", "13/07", "14/07", "15/07", "16/07", "17/07"]
     y-axis "Points Remaining" 0 --> 50
 
@@ -149,9 +149,34 @@ Batch email integration, updated documentation, added security, permanently depl
 
 ```mermaid
 xychart-beta
-    title "Sprint 4 Burndown"
+    title "Sprint 6 Burndown"
     x-axis ["20/07", "21/07", "22/07", "23/07", "24/07", "27/07", "28/07", "29/07", "30/07", "31/07"]
     y-axis "Points Remaining" 0 --> 35
+
+    line "Ideal" [0]
+    line "Actual" [0]
+```
+
+## Completed Work
+
+
+## Metrics
+
+| Metric   | Value | Unit |
+| -------- | ----- | ---- |
+| Velocity |       |      |
+# Sprint 7 Summary
+
+## Goal
+
+
+## Burndown
+
+```mermaid
+xychart-beta
+    title "Sprint 7 Burndown"
+    x-axis ["03/08", "04/08", "05/08", "06/08", "07/08", "10/08", "11/08", "12/08", "13/08", "14/08"]
+    y-axis "Points Remaining" 0 --> 50
 
     line "Ideal" [0]
     line "Actual" [0]
