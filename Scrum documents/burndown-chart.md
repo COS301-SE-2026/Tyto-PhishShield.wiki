@@ -118,7 +118,7 @@ Created initial leaderboard page<br>
 # Sprint 5 Summary
 
 ## Goal
-Being integrating
+Begin integrating
 
 ## Burndown
 
@@ -144,32 +144,32 @@ Batch email integration, updated documentation, added security, permanently depl
 
 ## Goal
 
-
+Integrate system and deploy system.
 ## Burndown
 
 ```mermaid
 xychart-beta
     title "Sprint 6 Burndown"
     x-axis ["20/07", "21/07", "22/07", "23/07", "24/07", "27/07", "28/07", "29/07", "30/07", "31/07"]
-    y-axis "Points Remaining" 0 --> 35
+    y-axis "Points Remaining" 0 --> 80
 
-    line "Ideal" [20]
-    line "Actual" [0]
+    line "Ideal" [80, 71, 62, 53, 44, 35, 26, 17, 8, 0]
+    line "Actual" [80, 70, 64, 58, 46, 32, 27, 7, 0, 0]
 ```
 
 ## Completed Work
-
+Finished documentation, deployed all services, integrated xp and leader board, got all things ready for demo 2.
 
 ## Metrics
 
-| Metric   | Value | Unit |
-| -------- | ----- | ---- |
-| Velocity |       |      |
+| Metric   | Value | Unit   |
+| -------- | ----- | ------ |
+| Velocity | 42    | issues |
 # Sprint 7 Summary
 
 ## Goal
 
-
+Connect up webhooks for extracting mailing data, begin implementing analytics service, set up new services, work on frontend design and user flow.
 ## Burndown
 
 ```mermaid
