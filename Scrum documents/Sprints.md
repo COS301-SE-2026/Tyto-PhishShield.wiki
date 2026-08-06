@@ -149,3 +149,12 @@ Frikkie + Darius:<br>
 - [X] Add unit tests to xp
 - [X] Add CI for integration tests
 - [ ] Add ensure integration tests run on all services
+
+# Sprint 7
+Dates: 3 August 2026 - 14 August 2026
+
+|          03/08           |           04/08           |           05/08           |           06/08           |           07/08           |          10/08           |           11/08           |           12/08           |             13/08             |              14/08               |
+| :----------------------: | :-----------------------: | :-----------------------: | :-----------------------: | :-----------------------: | :----------------------: | :-----------------------: | :-----------------------: | :---------------------------: | :------------------------------: |
+|     Sprint Planning      | Send details of work done | Send details of work done | Send details of work done | Send details of work done | Integrate current system | Send details of work done | Send details of work done |   Send details of work done   |         Integrate sprint         |
+| Team meeting @9:30-11:30 |                           |                           | Team meeting @13:30-14:30 |                           | Team meeting @9:30-11:30 |                           |                           | Industry meeting @13:30-14:30 | Integration meeting @15:00-16:00 |
+|                          |       Dev + testing       |       Dev + testing       |       Dev + testing       |       Dev + testing       |      Dev + testing       |       Dev + testing       |       Dev + testing       |         Dev + testing         |       Sprint Retrospective       |

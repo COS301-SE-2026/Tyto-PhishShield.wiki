@@ -176,10 +176,10 @@ Connect up webhooks for extracting mailing data, begin implementing analytics se
 xychart-beta
     title "Sprint 7 Burndown"
     x-axis ["03/08", "04/08", "05/08", "06/08", "07/08", "10/08", "11/08", "12/08", "13/08", "14/08"]
-    y-axis "Points Remaining" 0 --> 50
+    y-axis "Points Remaining" 0 --> 116
 
-    line "Ideal" [0]
-    line "Actual" [0]
+    line "Ideal" [116, 103, 90, 77, 64, 51, 38, 25, 12, 0]
+    line "Actual" [116, 116, 116]
 ```
 
 ## Completed Work
