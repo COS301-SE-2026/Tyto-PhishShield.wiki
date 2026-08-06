@@ -2,6 +2,51 @@
 1. **Meeting Details** <br>
 	Project Name: Tyto-PhishShield <br>
 	Client: Tyto/DNS <br>
+	Meeting Number: 17 <br>
+	Meeting Type: Catch-up meeting <br>
+	Date: 06/08/2026 <br>
+	Time: 13:30 <br>
+	Location: Online <br>
+2. **Attendees**<br>
+	FiveGuys (all members present) <br>
+3. **Apologies**<br>
+	None. <br>
+4. **Discussion summary**<br>
+	- Team members suggested a selection of possible domains, from which we selected the top 3 selected as a group (example-company.co.za; gmaill.co.za; office365.co.za). To be presented to Industry mentors for a final selection of two domains to be used - example-company.co.za and gmaill.co.za was selected.
+        - Official decision to change "Campaigns" to "Phishing Waves".
+        - Josua would also like to request 8GB (instead of the current 4GB) of RAM for the server (to support the service to create medium difficulty phishing emails). To be also presented to the Industry Mentors.
+        - Nico to streamline the owl logo on the frontend and email widget (MS Outlook).
+        - Darius explained what he envisioned for the web hook, as well as the possibility of setting up and using ngrok.
+5. **Next Meeting**<br>
+	- 10 August (Internal) <br>
+---
+## Minutes of the Meeting (Internal)
+1. **Meeting Details** <br>
+	Project Name: Tyto-PhishShield <br>
+	Client: Tyto/DNS <br>
+	Meeting Number: 16 <br>
+	Meeting Type: Sprint planning <br>
+	Date: 03/08/2026 <br>
+	Time: 10:30 <br>
+	Location: Co-labs (IT building) <br>
+2. **Attendees**<br>
+	FiveGuys (all members present) <br>
+3. **Apologies**<br>
+	None. <br>
+4. **Discussion summary**<br>
+	- Josua confirmed a list of team members' "to-do" items for the new sprint (3-14 Aug).
+        - Heindrich and Frikkie was tasked with setting up the frontend and backend for the Analytics Service. Frikkie should communicate which services/endpoints is required from the backend to display correctly and remove the current mock data.
+        - Darius and Nico was tasked with working on the mailing service by enhancing/improving the current functionality. A suggestion was made to separate the Campaigns page into a "Phishing Waves" (or similar) page, and a separate Emails page. This obviously also affects Frontend.
+        - Josua advised on setting up specific issues on the project board for each team member, along with an effort estimate, start and end dates, priority, and Demo 3 goal. The burndown chart also needs to be updated accordingly. The idea is to have at least three issues completed by the end of the first week, or six by the end of the second week.
+        - Darius is also to be involved in the expansion of the LLM-based service.
+        - Josua is also to be involved in the setting up of the LLM-based service, and the improvement of Waves (Campaigns) service, resource limits, and staging to production pipeline.
+5. **Next Meeting**<br>
+	- 06 August (Internal) <br>
+---
+## Minutes of the Meeting (Internal)
+1. **Meeting Details** <br>
+	Project Name: Tyto-PhishShield <br>
+	Client: Tyto/DNS <br>
 	Meeting Number: 15 <br>
 	Meeting Type: Demo 2 planning <br>
 	Date: 27/07/2026 <br>
