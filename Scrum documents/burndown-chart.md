@@ -179,7 +179,7 @@ xychart-beta
     y-axis "Points Remaining" 0 --> 116
 
     line "Ideal" [116, 103, 90, 77, 64, 51, 38, 25, 12, 0]
-    line "Actual" [116, 116, 116]
+    line "Actual" [116, 116, 116, 114]
 ```
 
 ## Completed Work
