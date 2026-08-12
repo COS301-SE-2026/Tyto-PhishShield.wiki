@@ -36,7 +36,7 @@ pnpm ngrok config add-authtoken <AUTH_TOKEN>
 ### 3. Start the tunnel
 
 ```
-pnpm http 3001
+pnpm ngrok http 3001
 ```
 
 After a second or two a public ngrok URL will be provided in console. 
