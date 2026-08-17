@@ -12,18 +12,18 @@
 3. **Apologies**<br>
 	None. <br>
 4. **Discussion summary**<br>
-	- Team agreed the sprint plan for the current sprint (17-28 August), covering the following items:
-            a) Wave service: complete the outstanding basic functionality (Darius, Nico).
-            b) Emails: add edit and delete functionality (Darius, Nico).
-            c) Set up basic LLM functionality (Darius).
-            d) Fix the emails page; move template edit/delete and scheduling functionality across to the wave service (Nico).
-            e) Fix the flow for where emails and waves are sent from (Darius, Josua).
-            f) Add frontend unit tests (Frikkie).
-            g) Fix account authentication with Auth0 (Heindrich, Josua).
-            h) Add CSV import functionality (Frikkie, Heindrich).
-            i) Move the OTP endpoint (Josua).
-            j) Set up a company data import service (to be confirmed - Frikkie).
-            k) Continue work on documentation (all members).
+	- Team agreed the sprint plan for the current sprint (17-28 August), covering the following items: <br>
+            a) Wave service: complete the outstanding basic functionality (Darius, Nico). <br>
+            b) Emails: add edit and delete functionality (Darius, Nico). <br>
+            c) Set up basic LLM functionality (Darius). <br>
+            d) Fix the emails page; move template edit/delete and scheduling functionality across to the wave service (Nico). <br>
+            e) Fix the flow for where emails and waves are sent from (Darius, Josua). <br>
+            f) Add frontend unit tests (Frikkie). <br>
+            g) Fix account authentication with Auth0 (Heindrich, Josua). <br>
+            h) Add CSV import functionality (Frikkie, Heindrich). <br>
+            i) Move the OTP endpoint (Josua). <br>
+            j) Set up a company data import service (to be confirmed - Frikkie). <br>
+            k) Continue work on documentation (all members). <br>
 5. **Next Meeting**<br>
 	- 20 August (TBC) <br>
 ---
