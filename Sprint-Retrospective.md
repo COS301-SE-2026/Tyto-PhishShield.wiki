@@ -24,10 +24,16 @@
 | Began integrating and connected all the services with the events using Rabbit | Integration communication can improve. Testing policy can be improved.| We will begin working more together when back from vacation which will improve integration velocity. Getting everything connected.|
 # Sprint 6
 
-| What worked well? | What could be improved? | What will we commit to doing in the next sprint? |
-| ----------------- | ----------------------- | ------------------------------------------------ |
-|                   |                         |                                                  |
+| What worked well?                                                                                            | What could be improved?                                                               | What will we commit to doing in the next sprint?                                                          |
+| ------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
+| Having a practice demo with our clients helped us understand the project in a more business oriented aspect. | Setting up proper plans on what we need to complete on our project board can help us. | We will set up a good list of issues on our project board to commit to complete at the end of the sprint. |
+| We also used a check list to make sure we had the core features ready for demo 2.                            |                                                                                       |                                                                                                           |
 # Sprint 7
+
+| What worked well?                                                                                         | What could be improved?                                                             | What will we commit to doing in the next sprint?     |
+| --------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- | ---------------------------------------------------- |
+| Setting up proper issues that we planned to get done by the end of the sprint increased our productivity. | Sticking to the issues and actually completing all that we planned can be improved. | Seeing what issues are really needed for the sprint. |
+# Sprint 8
 
 | What worked well? | What could be improved? | What will we commit to doing in the next sprint? |
 | ----------------- | ----------------------- | ------------------------------------------------ |
