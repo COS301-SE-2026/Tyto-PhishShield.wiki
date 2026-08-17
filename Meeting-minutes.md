@@ -2,6 +2,109 @@
 1. **Meeting Details** <br>
 	Project Name: Tyto-PhishShield <br>
 	Client: Tyto/DNS <br>
+	Meeting Number: 21 <br>
+	Meeting Type: Sprint Planning meeting <br>
+	Date: 17/08/2026 <br>
+	Time: 10:30 <br>
+	Location: In-person (Colabs) <br>
+2. **Attendees**<br>
+	FiveGuys (all members present) <br>
+3. **Apologies**<br>
+	None. <br>
+4. **Discussion summary**<br>
+	- Team agreed the sprint plan for the current sprint (17-28 August), covering the following items: <br>
+            a) Wave service: complete the outstanding basic functionality (Darius, Nico). <br>
+            b) Emails: add edit and delete functionality (Darius, Nico). <br>
+            c) Set up basic LLM functionality (Darius). <br>
+            d) Fix the emails page; move template edit/delete and scheduling functionality across to the wave service (Nico). <br>
+            e) Fix the flow for where emails and waves are sent from (Darius, Josua). <br>
+            f) Add frontend unit tests (Frikkie). <br>
+            g) Fix account authentication with Auth0 (Heindrich, Josua). <br>
+            h) Add CSV import functionality (Frikkie, Heindrich). <br>
+            i) Move the OTP endpoint (Josua). <br>
+            j) Set up a company data import service (to be confirmed - Frikkie). <br>
+            k) Continue work on documentation (all members). <br>
+5. **Next Meeting**<br>
+	- 20 August (TBC) <br>
+---
+## Minutes of the Meeting (Academic mentor)
+1. **Meeting Details** <br>
+	Project Name: Tyto-PhishShield <br>
+	Client: Tyto/DNS <br>
+	Meeting Number: 20 <br>
+	Meeting Type: Academic mentor meeting <br>
+	Date: 14/08/2026 <br>
+	Time: 13:40 <br>
+	Location: Online <br>
+2. **Attendees**<br>
+	Avinash Singh (Academic mentor); FiveGuys (4 members present) <br>
+3. **Apologies**<br>
+	Nico Theron (unforeseen circumstances, car broke down). <br>
+4. **Discussion summary**<br>
+	- Reviewed the Demo 2 grading rubric: total score 175/230 (76.09%).
+        - Largest mark losses: Architectural Requirements 12/20 (–8); Five (5) Core Features 43/50 (–7); - Updated Brand Style Guide 0/5 (–5, might be due to AI checks, to be confirmed with Keith as he was the marker for that section); Testing Policy Document 5.5/10 (–4.5); CI/Testing 15/20 (–5); Coding Standards Document 6/10 (–4); Updated Use Cases + Use Case Diagrams 6/10 (–4); Lecturer Mentor score 7/10 (–3).
+        - Full marks retained on: Project Overview, Updated Functional Requirements, Deployment Diagram, User Manual Document, and Industry Mentor score.
+        - Q&A (8/10) and Overall Demo Presentation (7.5/10) deductions not fully explained by the rubric.
+        - Avinash explained that the marks obtained were in general good, and also pointed out specific improvements that could be made in the areas where the most marks were lost.
+        - Agreed improvement actions ahead of Demo 3: submit the Brand Style Guide; expand the Testing Policy and Coding Standards documents; strengthen Architectural Requirements justification; revise Use Cases and Use Case Diagrams; tighten core feature delivery and Q&A preparation.
+5. **Next Meeting**<br>
+	- 17 August (Internal) <br>
+---
+## Minutes of the Meeting (Industry mentors)
+1. **Meeting Details** <br>
+	Project Name: Tyto-PhishShield <br>
+	Client: Tyto/DNS <br>
+	Meeting Number: 19 <br>
+	Meeting Type: Industry mentor meeting <br>
+	Date: 13/08/2026 <br>
+	Time: 13:45 <br>
+	Location: Online <br>
+2. **Attendees**<br>
+	Michael Horwitz and Gilles Teuwen (Industry Mentors); FiveGuys (all members present) <br>
+3. **Apologies**<br>
+	None. <br>
+4. **Discussion summary**<br>
+	- Reviewed Demo 2 outcome: team achieved a distinction overall, but lost marks on documentation, overall presentation, and Q&A on the five core features (7 marks lost) – reasons unclear, team to query the markers.
+        - Agreed to send Michael the Demo 2 recording and a short written summary rather than doing a live walkthrough.
+        - System status: leaderboard and XP live (XP awarded for correct incident reports; incorrect reports assign an education-page task that also awards XP); user management page complete; email, scheduling, and campaign functionality working (campaigns being refactored); admin analytics page still outstanding; LLM service and analytics service remain the two MVP blockers.
+        - Domain names: Michael has permission to register the project domains; the registration gateway was down at the time, so he will retry or purchase directly and reconcile later.
+        - DevOps update (Josua): moved from a single Docker Compose file to separated production and staging environments with resource limiting configured; performance and resource usage are better than expected.
+        - Phishing email difficulty tiers (Darius) proposed: Low (generic, non-personalised), Medium (common user data via shared templates), Hard (additional personal data, sourced from client-provided company data or possibly data scraping), plus a new “bonus” tier for a single admin-crafted targeted (spear-phishing) email kept outside MVP scope.
+        - Data-sourcing options discussed: third-party scraping services vs. searching existing leaked/aggregated data, both raising ToS/ethical concerns (e.g. LinkedIn).
+        - Michael's guidance: prioritise legitimate company-provided data and common workplace-tool APIs (Slack/Discord/CRM) over external scraping; if scraping is explored later, keep it narrowly targeted rather than mass/automated, use a proxy, and restrict testing to consenting participants.
+        - Suggested an organogram upload feature so simulated emails reflect plausible reporting lines, and a communication-graph visualisation (from Slack/Discord data) showing phishing/priming emails as coloured arrows over legitimate communication links.
+        - Registration: Josua proposed importing an employee list (e.g. CSV) to restrict registration to verified employees; agreed as a good direction, to be demoed with a handcrafted sample CSV.
+5. **Next Meeting**<br>
+	- 14 August (Academic mentor) <br>
+---
+## Minutes of the Meeting (Internal)
+1. **Meeting Details** <br>
+	Project Name: Tyto-PhishShield <br>
+	Client: Tyto/DNS <br>
+	Meeting Number: 18 <br>
+	Meeting Type: Catch-up meeting <br>
+	Date: 10/08/2026 <br>
+	Time: 10:30 <br>
+	Location: In-person (Colabs) <br>
+2. **Attendees**<br>
+	FiveGuys (all members present) <br>
+3. **Apologies**<br>
+	None. <br>
+4. **Discussion summary**<br>
+	- Reviewed the sprint board (GitHub Wiki): Backlog 6/10 items (estimate 17 points, not started); Ready 2/5 items (estimate 9 points); In Progress 6/10 items (estimate 24 points); In Review 1/5 items (estimate 1 point); Done this sprint 19 items (estimate 58 points).
+        - Darius in progress on moving batch-emails to the Wave Service (#350) and adding the waves/wave-recipient table (#351); Ready items #307 (variable substitution for email sending endpoints) and #306 (user variable table for mailing) queued up next.
+        - Heindrich in progress on the analytics service (#290, 83% complete) and per-user stats (#334); general stats for overview (#331) currently in review.
+        - Frikkie completed accessibility functionality under Settings (#309) and the “for other companies” landing page section (#311).
+        - Nico completed the Outlook add-in logo change (#319).
+        - Josua completed Docker image compaction via multi-staging (#339).
+Agreed priority is to close out the remaining In Progress P0 items (analytics service, wave-service migration) before the team picks up new Backlog items.
+5. **Next Meeting**<br>
+	- 13 August (Industry Mentors) <br>
+---
+## Minutes of the Meeting (Internal)
+1. **Meeting Details** <br>
+	Project Name: Tyto-PhishShield <br>
+	Client: Tyto/DNS <br>
 	Meeting Number: 17 <br>
 	Meeting Type: Catch-up meeting <br>
 	Date: 06/08/2026 <br>
