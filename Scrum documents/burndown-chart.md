@@ -176,17 +176,23 @@ Connect up webhooks for extracting mailing data, begin implementing analytics se
 xychart-beta
     title "Sprint 7 Burndown"
     x-axis ["03/08", "04/08", "05/08", "06/08", "07/08", "10/08", "11/08", "12/08", "13/08", "14/08"]
-    y-axis "Points Remaining" 0 --> 116
+    y-axis "Points Remaining" 0 --> 110
 
-    line "Ideal" [116, 103, 90, 77, 64, 51, 38, 25, 12, 0]
-    line "Actual" [116, 116, 116, 109]
+    line "Ideal" [105, 93, 81, 69, 57, 45, 33, 21, 9, 0]
+    line "Actual" [105, 105, 105, 98, 92, 74, 69, 44, 20, 0]
 ```
 
 ## Completed Work
-
+Set up analytics service logic<br>
+Implemented proper DevOps systems and deployment pipeline<br>
+Added basic webhook for analytics<br>
+Began integrating frontend analytics<br>
+Rebranded campaigns to Phishing Waves<br>
+Set up LLM and Waves services<br>
+Added some basic frontend updates
 
 ## Metrics
 
-| Metric   | Value | Unit |
-| -------- | ----- | ---- |
-| Velocity |       |      |
+| Metric   | Value | Unit                      |
+| -------- | ----- | ------------------------- |
+| Velocity | 105   | issue estimates / 2 weeks |
