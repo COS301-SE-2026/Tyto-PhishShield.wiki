@@ -2,6 +2,30 @@
 1. **Meeting Details** <br>
 	Project Name: Tyto-PhishShield <br>
 	Client: Tyto/DNS <br>
+	Meeting Number: 22 <br>
+	Meeting Type: Catch-up meeting <br>
+	Date: 21/08/2026 <br>
+	Time: 9:00 <br>
+	Location: Online (Discord) <br>
+2. **Attendees**<br>
+	FiveGuys (all members present) <br>
+3. **Apologies**<br>
+	None. <br>
+4. **Discussion summary**<br>
+	- Team discussed what all was done so far in the sprint covering the following items: <br>
+            a) Wave service will be completed soon and will be able to be integrated with the outstanding basic functionality (Darius, Nico). <br>
+            b) Emails: add edit and delete functionality will soon be integrated into the newly designed email frontend (Nico). <br>
+            c) Demonstrated basic LLM functionality and email generation (Josua). <br>
+            d) Frontend analytics design has been partially integrated and waves analytics is being prepared (Frikkie). <br>
+            e) Role guards with Auth0 has been added on all existing endpoints (Heindrich). <br>
+            f) The OTP and login endpoint is moved fully to the frontend  (Josua). <br>
+5. **Next Meeting**<br>
+	- 24 August (TBC) <br>
+
+## Minutes of the Meeting (Internal)
+1. **Meeting Details** <br>
+	Project Name: Tyto-PhishShield <br>
+	Client: Tyto/DNS <br>
 	Meeting Number: 21 <br>
 	Meeting Type: Sprint Planning meeting <br>
 	Date: 17/08/2026 <br>
