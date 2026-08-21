@@ -18,7 +18,7 @@
             c) Demonstrated basic LLM functionality and email generation (Josua). <br>
             d) Frontend analytics design has been partially integrated and waves analytics is being prepared (Frikkie). <br>
             e) Role guards with Auth0 has been added on all existing endpoints (Heindrich). <br>
-            f) The OTP and login endpoint is moved fully to the frontend  (Josua). <br>
+            f) The OTP and login endpoint is moved fully to the api-gateway(Josua). <br>
 5. **Next Meeting**<br>
 	- 24 August (TBC) <br>
 
