@@ -1,3 +1,50 @@
+## Minutes of the Meeting (Academic mentor)
+1. **Meeting Details** <br>
+    Project Name: Tyto-PhishShield <br>
+    Client: Tyto/DNS <br>
+    Meeting Number: 24 <br>
+    Meeting Type: Academic mentor meeting <br>
+    Date: 25/08/2026 <br>
+    Time: 13:30 <br>
+    Location: Online (Google meets) <br>
+2. **Attendees** <br>
+    FiveGuys (all members present), Dr Avinash Singh <br>
+3. **Apologies** <br>
+    None. <br>
+4. **Discussion Summary** <br>
+     Note: relatively few activities are planned for this week as it is test week. Only a few additional updates were provided by the team in terms of progress relevant to Demo 3:
+     - Opportunities were provided to ask Dr Singh specific questions regarding the expectations for demo 3. This included specific questions on documentation.
+     - Frikkie demonstrated the current look and functionality of the analytics and reports pages. As explained, only a few missing statistics-based features on the analytics page is to be implemented by the end of the week. The required endpoints and functions (backend, Heindrich) has since been implemented. The associated reports page is also functioning, with the exception of the Wave-related features (pending completion and integration from the backend side). Darius (backend) and Nico (frontend) has been busy with this.
+     - Dr Singh wanted to know if any other analytics-based statistics are planned to be displayed to which Heindrich answered that we are considering other useful statistics to be shown (both on the analytics page and dashboard pages, for example), but careful consideration regarding what is insightful and useful to calculate and show must be made.
+     - Josua also added on the recent LLM developments regarding the setting up of mails which are rather successful. This feature is to be refined more and will be fully functional by Demo 3.
+     - Dr Singh also advised us to have several accounts registered and ready to help demonstrate certain email-based functionality (especially during demo 3 and 4), which will add more value to the demonstration on the day.
+5. **Next Meeting** <br>
+     - 25 August (Academic mentor meeting)
+---
+## Minutes of the Meeting (Internal)
+1. **Meeting Details** <br>
+    Project Name: Tyto-PhishShield <br>
+    Client: Tyto/DNS <br>
+    Meeting Number: 23 <br>
+    Meeting Type: Catch-up meeting <br>
+    Date: 24/08/2026 <br>
+    Time: 16:30 <br>
+    Location: Online (Discord) <br>
+2. **Attendees** <br>
+    FiveGuys (all members present) <br>
+3. **Apologies** <br>
+    None. <br>
+4. **Discussion Summary** <br>
+     Note: relatively few activities are planned for this week as it is test week. Only a few additional updates were     provided by the team in terms of what was completed in the second week of the sprint:
+     - The Wave service is essentially completed from the backend perspective (Darius). Nico is to complete the frontend integration by the end of the week.
+     - Emails: Add, edit, and delete functionality is yet to be integrated into the Email page frontend (Nico).
+     - The remaining functionality on the frontend of the analytics page is to be integrated (Frikkie) as Heindrich has completed the required functionality/services from the backend.
+     - The reports page integration (frontend) is to be completed using existing and new backend endpoints (Frikkie)
+     - Efforts regarding the update of documentation is required before Demo 3. The team is requested to consider specific questions to the academic mentor in order to ensure the documentation meets specific requirements for Demo 3.
+     - Discussions surrounding the planning of meetings during test week concluded where the Academic mentor meeting was then scheduled for the 25th of August, and the industry mentors meeting is to be arranged for the 28th of August (pending confirmation).
+5. **Next Meeting** <br>
+     - 25 August (Academic mentor meeting)
+---
 ## Minutes of the Meeting (Internal)
 1. **Meeting Details** <br>
 	Project Name: Tyto-PhishShield <br>
@@ -21,7 +68,7 @@
             f) The OTP and login endpoint is moved fully to the api-gateway(Josua). <br>
 5. **Next Meeting**<br>
 	- 24 August (TBC) <br>
-
+---
 ## Minutes of the Meeting (Internal)
 1. **Meeting Details** <br>
 	Project Name: Tyto-PhishShield <br>
