@@ -196,3 +196,34 @@ Added some basic frontend updates
 | Metric   | Value | Unit                      |
 | -------- | ----- | ------------------------- |
 | Velocity | 105   | issue estimates / 2 weeks |
+# Sprint 8 Summary
+
+## Goal
+
+Finnish analytics service, Create company data import service, complete wave service frontend transition, integrate reports page in the frontend, connect the LLM service to the LLM Gateway
+## Burndown
+
+```mermaid
+xychart-beta
+    title "Sprint 8 Burndown"
+    x-axis ["17/08", "18/08", "19/08", "20/08", "21/08", "22/08", "25/08", "26/08", "27/08", "28/08"]
+    y-axis "Points Remaining" 0 --> 90
+
+    line "Ideal" [87, 77, 67, 57, 47, 37, 27, 17, 7, 0]
+    line "Actual" [87, 76, 71, 58, 44, 32, 26, 20, 15, 0]
+```
+
+## Completed Work
+Designed create new emails page for single email sending<br>
+Designed page for viewing and managing email templates<br>
+Integrate report page in the frontend to display report information<br>
+Connected the LLM service to the external LLM Gateway<br>
+Fixed accounts endpoints<br>
+Added and implemented company data microservice<br>
+Updated documentation<br>
+
+## Metrics
+
+| Metric   | Value | Unit                      |
+| -------- | ----- | ------------------------- |
+| Velocity | 87    | issue estimates / 2 weeks |
