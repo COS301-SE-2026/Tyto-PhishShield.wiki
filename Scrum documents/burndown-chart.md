@@ -207,10 +207,10 @@ Finnish analytics service, Create company data import service, complete wave ser
 xychart-beta
     title "Sprint 8 Burndown"
     x-axis ["17/08", "18/08", "19/08", "20/08", "21/08", "22/08", "25/08", "26/08", "27/08", "28/08"]
-    y-axis "Points Remaining" 0 --> 90
+    y-axis "Points Remaining" 0 --> 115
 
-    line "Ideal" [87, 77, 67, 57, 47, 37, 27, 17, 7, 0]
-    line "Actual" [87, 76, 71, 58, 44, 32, 26, 20, 15, 0]
+    line "Ideal" [112, 100, 88, 76, 64, 52, 40, 28, 16, 0]
+    line "Actual" [112, 101, 96, 83, 69, 57, 50, 40, 30, 0]
 ```
 
 ## Completed Work
@@ -226,4 +226,4 @@ Updated documentation<br>
 
 | Metric   | Value | Unit                      |
 | -------- | ----- | ------------------------- |
-| Velocity | 87    | issue estimates / 2 weeks |
+| Velocity | 112   | issue estimates / 2 weeks |
