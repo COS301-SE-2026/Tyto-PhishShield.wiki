@@ -227,3 +227,29 @@ Updated documentation<br>
 | Metric   | Value | Unit                      |
 | -------- | ----- | ------------------------- |
 | Velocity | 112   | issue estimates / 2 weeks |
+# Sprint 9 Summary
+
+## Goal
+
+In progress...
+## Burndown
+
+```mermaid
+xychart-beta
+    title "Sprint 8 Burndown"
+    x-axis ["31/08", "01/09", "02/09", "03/09", "04/09", "07/09", "08/09", "09/09", "10/09", "11/09"]
+    y-axis "Points Remaining" 0 --> 130
+
+    line "Ideal" [123, 110, 97, 84, 71, 58, 45, 32, 19, 0]
+    line "Actual" [123, 112, 42, 0, 0, 0, 0, 0, 0, 0]
+```
+
+## Completed Work
+Had everything ready for demo 3
+
+## Metrics
+
+| Metric   | Value | Unit                   |
+| -------- | ----- | ---------------------- |
+| Velocity | 123   | issue esitmates / week |
+In progress...
