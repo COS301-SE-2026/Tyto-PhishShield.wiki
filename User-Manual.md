@@ -148,3 +148,13 @@ Reached by clicking your avatar in the top bar. Shows your account details (name
 PhishShield includes an Outlook add-in that lets you report a suspicious email directly from your inbox. Once installed, a "Report Phishing" button appears in the Outlook ribbon when you have an email open or selected. Clicking it submits the email directly to PhishShield for scoring, awards you XP if it was a simulated campaign email.
 
 <img width="821" height="413" alt="image" src="https://github.com/user-attachments/assets/8b83f57b-7e8f-42b1-a4ad-3d65dcc5e4d6" />
+
+If the add-in feature is unavailable, the xml manifest file needs to be uploaded. This can be done by downloading the manifest file at https://capstone-five-guys.dns.net.za/addin/manifest.xml, and saving the manifest.xml file. In MS Outlook, in the top ribbon, click on the "Add-ins" group in the ribbon, followed by clicking on "Get add-ins". On the modal that pops up click "My add-ins" and then click "Add a custom add-in", followed by "from file" and then upload the manifest.xml that you previously saved.
+
+<img width="959" height="486" alt="image1" src="https://github.com/user-attachments/assets/00cc6ce9-b9e6-4cf8-9638-2d548bc17875" />
+
+<img width="956" height="484" alt="image2" src="https://github.com/user-attachments/assets/66222ab1-514b-46d1-ae76-b9473832226b" />
+
+<img width="956" height="480" alt="image3" src="https://github.com/user-attachments/assets/0e93adcf-7039-43a9-b4b6-94d673b7ed67" />
+
+<img width="956" height="480" alt="image4" src="https://github.com/user-attachments/assets/0c3b68db-fef6-46f1-a7d1-1c0e9fcb0a42" />
