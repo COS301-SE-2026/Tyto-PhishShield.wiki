@@ -148,7 +148,7 @@ Frikkie + Darius:<br>
 - [X] Add unit tests to report
 - [X] Add unit tests to xp
 - [X] Add CI for integration tests
-- [ ] Add ensure integration tests run on all services
+- [X] Add ensure integration tests run on all services
 
 # Sprint 7
 Dates: 3 August 2026 - 14 August 2026
