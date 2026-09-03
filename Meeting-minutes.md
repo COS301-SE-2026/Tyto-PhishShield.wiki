@@ -1,3 +1,55 @@
+## Minutes of the Meeting (Internal)
+1. **Meeting Details** <br>
+    Project Name: Tyto-PhishShield <br>
+    Client: Tyto/DNS <br>
+    Meeting Number: 26 <br>
+    Meeting Type: Internal sprint-planning meeting <br>
+    Date: 31/08/2026 <br>
+    Time: 10:30 <br>
+    Location: Online (Discord) <br>
+2. **Attendees** <br>
+    FiveGuys (all members present) <br>
+3. **Apologies** <br>
+    None. <br>
+4. **Discussion Summary** <br>
+     - An update on which critical features needs to be implemented/completed before Demo 3 was given.
+     - Work to be done includes the service contract part that was recently lectured to show how frontend and backend communicates and what is expected from backend. Counts ~15 marks in demo 3. NFR testing (Heindrich to start with this using postman approach).
+     - Frikkie is to update the Help Centre page with more FAQs, more clickable links, as well as useful tutorials as the website features have expanded since Demo 2. 
+     - All mock data on the remaining pages (Dashboard (2 views), Analytics, Reports, User profile) is to be replaced by actual data calls (or derived/inferred) by Frikkie
+     - Nico is to complete the last Wave page integration, as well as provide further help with the Mailing service or as needed.
+     - Deployment diagram finalisation (Josua).
+     - Deployment (to the domain) to be done by Josua - need up to date backend and frontend branches in dev and main. Might require assistance of another available group member. 
+     - Company service card backend that allows admins to add a list of company employees using a csv (Josua), ready to be implemented on frontend (Frikkie).
+     - Employee ID to be added on Register page (frontend) - without this cannot register (Frikkie and Josua).
+     - Mailing page (Nico and Darius) integration to be completed.
+     - Change password (as admin from Users page), and also per user from settings page to be completed (Frikkie).
+     - Setting up of page once user has clicked on a phishing email that has a tracking ID and backend can track which user to deduct xp from said user (Frikkie and Darius).
+     - Any outstanding documentation to be done before Demo 3 to be done by all group members.
+5. **Next Meeting** <br>
+     - TBD (Internal meeting)
+---
+## Minutes of the Meeting (Industry mentor)
+1. **Meeting Details** <br>
+    Project Name: Tyto-PhishShield <br>
+    Client: Tyto/DNS <br>
+    Meeting Number: 25 <br>
+    Meeting Type: Industry mentor meeting <br>
+    Date: 28/08/2026 <br>
+    Time: 15:30 <br>
+    Location: Online (Google meets) <br>
+2. **Attendees** <br>
+    FiveGuys (all members present), Gilles Teuwen <br>
+3. **Apologies** <br>
+    None. <br>
+4. **Discussion Summary** <br>
+     - An update on the general progress of the project was made, and a general feeling of the group in terms of the general progress made.
+     - Frikkie demonstrated the current look and functionality of the analytics and reports pages, as well as the notifications function of the website. The last few features of the website that features mock data is to be replaced by actual data calls and/or derived data before Demo 3.
+     - Gilles commented that he is happy to note the progress, and also asked whether the group has considered any wow factors before Demo 4. The group commented that the main wow factor that will be focused on is spoofing of likely accounts to enhance the believability of the phishing 'campaigns'.
+     - Josua also added on the recent LLM developments regarding the setting up of mails which are rather successful, and further enhancements of this service will be done before Demo 4.
+     - Gilles also recommended the use of PostHog if the team is interested in using it as an all-in-one product analytics and developer platform that helps engineering and product teams understand user behavior, test features, and fix bugs in a single tool. He proceeded by demonstrating a few features (including analytics and session replays), and also commented that clients or examiners interested in devops often consider the use/integration of such a tool as an added 'bonus'.
+5. **Next Meeting** <br>
+     - 31 August (Internal meeting)
+---
 ## Minutes of the Meeting (Academic mentor)
 1. **Meeting Details** <br>
     Project Name: Tyto-PhishShield <br>
@@ -19,7 +71,7 @@
      - Josua also added on the recent LLM developments regarding the setting up of mails which are rather successful. This feature is to be refined more and will be fully functional by Demo 3.
      - Dr Singh also advised us to have several accounts registered and ready to help demonstrate certain email-based functionality (especially during demo 3 and 4), which will add more value to the demonstration on the day.
 5. **Next Meeting** <br>
-     - 25 August (Academic mentor meeting)
+     - 28 August (Industry mentor meeting)
 ---
 ## Minutes of the Meeting (Internal)
 1. **Meeting Details** <br>
