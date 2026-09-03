@@ -147,7 +147,7 @@ Frikkie + Darius:<br>
 - [X] Add unit tests to education
 - [X] Add unit tests to report
 - [X] Add unit tests to xp
-- [ ] Add CI for integration tests
+- [X] Add CI for integration tests
 - [X] Add ensure integration tests run on all services
 
 # Sprint 7
