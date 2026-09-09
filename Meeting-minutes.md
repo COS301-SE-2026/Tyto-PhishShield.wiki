@@ -2,6 +2,31 @@
 1. **Meeting Details** <br>
     Project Name: Tyto-PhishShield <br>
     Client: Tyto/DNS <br>
+    Meeting Number: 27 <br>
+    Meeting Type: Internal sprint-planning meeting <br>
+    Date: 07/09/2026 <br>
+    Time: 10:30 <br>
+    Location: In person (Colabs) <br>
+2. **Attendees** <br>
+    Frikkie, Heindrich, Darius, Josua <br>
+3. **Apologies** <br>
+    Nico let us know that he was sick <br>
+4. **Discussion Summary** <br>
+     - Josua agreed with Darius to set up a local LLM to add phishing score to reported emails that are not ours.
+     - Darius will be implementing a system to create on the fly emails between two users based on context. He will also be looking into spear phishing email generation.
+     - Josua and Heindrich will work on a service that tracks communication between users on Slack to create more context and recommended senders for the simulations.
+     - Darius and Josua will see how to add CSV variables from the company service to the mailing service. The mailing service will then add company structure information.
+     - Josua will add security certificates to services for encrypted traffic across all the services.
+     - The team as a whole will work on moving DTOs to global DTOs for easier maintenance for backend communication.
+     - Frikkie and Nico will polish frontend (animations / grey-outs / page fits)
+     - Josua and Darius will see how they can fix the websocket communication.
+5. **Next Meeting** <br>
+     - 10 September Industry Client meeting
+---
+## Minutes of the Meeting (Internal)
+1. **Meeting Details** <br>
+    Project Name: Tyto-PhishShield <br>
+    Client: Tyto/DNS <br>
     Meeting Number: 26 <br>
     Meeting Type: Internal sprint-planning meeting <br>
     Date: 31/08/2026 <br>
