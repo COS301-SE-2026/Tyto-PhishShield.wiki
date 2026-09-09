@@ -5,7 +5,7 @@
 
 | Name | Role | Fun Fact |
 | --- | --- | --- |
-| Josua Louw | Team Lead / Integration Master | I spent 3 days trying to get a cookie :) |
+| Josua Louw | Team Lead / DevOps Master | I spent 3 days trying to get a cookie :) |
 | Darius Erasmus | Backend Dev / Mailing service dev | I only have 2 pets, one a rabbit and the other a tortoise |
 | Heindrich Jansen | Backend Dev / Auth Master | Waar die vroutjies nie vry nie, gaan Heindrich nie bly nie |
 | Nico Theron | Frontend Dev / Outlook looker | I did aim in 3rd year |
