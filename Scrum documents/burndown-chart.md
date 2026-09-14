@@ -230,8 +230,8 @@ Updated documentation<br>
 # Sprint 9 Summary
 
 ## Goal
+Set up last few things for demo 3 and plan for wow factors
 
-In progress...
 ## Burndown
 
 ```mermaid
@@ -240,16 +240,16 @@ xychart-beta
     x-axis ["31/08", "01/09", "02/09", "03/09", "04/09", "07/09", "08/09", "09/09", "10/09", "11/09"]
     y-axis "Points Remaining" 0 --> 130
 
-    line "Ideal" [123, 110, 97, 84, 71, 58, 45, 32, 19, 0]
-    line "Actual" [123, 112, 42, 0, 0, 0, 0, 0, 0, 0]
+    line "Ideal" [145, 129, 113, 97, 81, 64, 48, 32, 16, 0]
+    line "Actual" [145, 134, 64, 22, 22, 22, 19, 16, 10, 0]
 ```
 
 ## Completed Work
 Had everything ready for demo 3
+Began setting things up for wow factors
 
 ## Metrics
 
 | Metric   | Value | Unit                   |
 | -------- | ----- | ---------------------- |
-| Velocity | 123   | issue esitmates / week |
-In progress...
+| Velocity | 72.5 | issue esitmates / week |
