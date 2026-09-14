@@ -238,7 +238,7 @@ Set up last few things for demo 3 and plan for wow factors
 xychart-beta
     title "Sprint 8 Burndown"
     x-axis ["31/08", "01/09", "02/09", "03/09", "04/09", "07/09", "08/09", "09/09", "10/09", "11/09"]
-    y-axis "Points Remaining" 0 --> 130
+    y-axis "Points Remaining" 0 --> 150
 
     line "Ideal" [145, 129, 113, 97, 81, 64, 48, 32, 16, 0]
     line "Actual" [145, 134, 64, 22, 22, 22, 19, 16, 10, 0]
