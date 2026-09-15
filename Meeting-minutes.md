@@ -27,13 +27,13 @@
 ---
 ## Minutes of the Meeting (Academic mentor)
 1. **Meeting Details** <br>
-    Project Name: Tyto-PhishShield
-    Client: Tyto/DNS
-    Meeting Number: 29
-    Meeting Type: Academic mentor meeting
-    Date: 11/09/2026
-    Time: 13:20
-    Location: Online (Google meets)
+    Project Name: Tyto-PhishShield <br>
+    Client: Tyto/DNS <br>
+    Meeting Number: 29 <br>
+    Meeting Type: Academic mentor meeting <br>
+    Date: 11/09/2026 <br>
+    Time: 13:20 <br>
+    Location: Online (Google meets) <br>
 2. **Attendees** <br>
     FiveGuys (all members present), Dr Avinash Singh
 3. **Apologies** <br>
