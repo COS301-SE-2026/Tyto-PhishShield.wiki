@@ -236,7 +236,7 @@ Set up last few things for demo 3 and plan for wow factors
 
 ```mermaid
 xychart-beta
-    title "Sprint 8 Burndown"
+    title "Sprint 9 Burndown"
     x-axis ["31/08", "01/09", "02/09", "03/09", "04/09", "07/09", "08/09", "09/09", "10/09", "11/09"]
     y-axis "Points Remaining" 0 --> 150
 
@@ -253,3 +253,28 @@ Began setting things up for wow factors
 | Metric   | Value | Unit                   |
 | -------- | ----- | ---------------------- |
 | Velocity | 72.5 | issue esitmates / week |
+# Sprint 10 Summary
+
+## Goal
+
+## Burndown
+
+```mermaid
+xychart-beta
+    title "Sprint 10 Burndown"
+    x-axis ["14/08", "15/09", "16/09", "17/09", "18/09", "21/09", "22/09", "23/09", "24/09", "25/09"]
+    y-axis "Points Remaining" 0 --> 150
+
+    line "Ideal" [145, 129, 113, 97, 81, 64, 48, 32, 16, 0]
+    line "Actual" [145]
+```
+
+## Completed Work
+
+
+## Metrics
+
+| Metric   | Value | Unit                   |
+| -------- | ----- | ---------------------- |
+| Velocity |  | issue esitmates / week |
+
