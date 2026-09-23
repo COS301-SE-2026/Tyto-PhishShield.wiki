@@ -2,6 +2,30 @@
 1. **Meeting Details** <br>
     Project Name: Tyto-PhishShield <br>
     Client: Tyto/DNS <br>
+    Meeting Number: 31 <br>
+    Meeting Type: Internal sprint-planning meeting <br>
+    Date: 20/09/2026 <br>
+    Time: 10:30 <br>
+    Location: Online (Discord) <br>
+2. **Attendees** <br>
+    Heindrich, Darius, Josua, Nico
+3. **Apologies** <br>
+    Frikkie apologized since he was at the University of Cape Town with his work.
+4. **Discussion Summary** <br>
+   - Hiendrich gave an update for the comms tracking service. He confirmed that the service can return nodes with edges showing how much people communicate with each other.
+   - Josua said that the security certificates and encryption on all communication paths is almost ready but may cause a slight decline in response times.
+   - Darius spoke on the mailing and llm services how the spear phishing can use more context and then also make use of the comms tracking data for replies. He also discussed how to manage reply scoring and replying to emails to try getting the employee to leak information.
+   - Nico gave the update from the frontend side that more company import data can be displayed and updates can be made. He also updated some animations and we discussed whether it will be ok to use AI animations for the frontend. We will check with our lecture mentor.
+   - Hiendirch asked Darius how the sender will be selected in the mailing service and discussed how he should send the comms data to the mailing service.
+   - Josua asked how soon the team can merge into main in this week.
+   - The team will be able to do so at any time.
+5. **Next Meeting** <br>
+    - 24 September 2026
+
+## Minutes of the Meeting (Internal)
+1. **Meeting Details** <br>
+    Project Name: Tyto-PhishShield <br>
+    Client: Tyto/DNS <br>
     Meeting Number: 30 <br>
     Meeting Type: Internal sprint-planning meeting <br>
     Date: 14/09/2026 <br>
