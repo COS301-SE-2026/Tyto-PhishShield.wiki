@@ -166,6 +166,7 @@ Dates: 17 August 2026 - 28 August 2026
 |     Sprint Planning      | Send details of work done | Send details of work done | Send details of work done | Send details of work done | Integrate current system | Send details of work done | Send details of work done |   Send details of work done   |         Integrate sprint         |
 | Team meeting @9:30-11:30 |                           |                           | Team meeting @13:30-14:30 |                           | Team meeting @9:30-11:30 |                           |                           | Industry meeting @13:30-14:30 | Integration meeting @15:00-16:00 |
 |                          |       Dev + testing       |       Dev + testing       |       Dev + testing       |       Dev + testing       |      Dev + testing       |       Dev + testing       |       Dev + testing       |         Dev + testing         |       Sprint Retrospective       |
+
 Make sure waves service can do all the basic things<br>
 Emails edit and delete<br>
 Add basic LLM features<br>
@@ -177,3 +178,30 @@ Add import csv <br>
 Move OTP end point <br>
 Setup company data import service?<br> 
 Work on docs<br>
+
+# Sprint 9
+Dates: 31 August 2026 - 11 September 2026
+
+|          17/08           |           18/08           |           19/08           |           20/08           |           21/08           |          24/08           |           25/08           |           26/08           |             27/08             |              28/08               |
+| :----------------------: | :-----------------------: | :-----------------------: | :-----------------------: | :-----------------------: | :----------------------: | :-----------------------: | :-----------------------: | :---------------------------: | :------------------------------: |
+|     Sprint Planning      | Send details of work done | Send details of work done | Send details of work done | Send details of work done | Integrate current system | Send details of work done | Send details of work done |   Send details of work done   |         Integrate sprint         |
+| Team meeting @9:30-11:30 |                           |                           | Team meeting @13:30-14:30 |                           | Team meeting @9:30-11:30 |                           |                           | Industry meeting @13:30-14:30 | Integration meeting @15:00-16:00 |
+|                          |       Dev + testing       |       Dev + testing       |       Dev + testing       |       Dev + testing       |      Dev + testing       |       Dev + testing       |       Dev + testing       |         Dev + testing         |       Sprint Retrospective       |
+
+# Sprint 10
+Dates: 14 September 2026 - 25 September 2026
+
+|          17/08           |           18/08           |           19/08           |           20/08           |           21/08           |          24/08           |           25/08           |           26/08           |             27/08             |              28/08               |
+| :----------------------: | :-----------------------: | :-----------------------: | :-----------------------: | :-----------------------: | :----------------------: | :-----------------------: | :-----------------------: | :---------------------------: | :------------------------------: |
+|     Sprint Planning      | Send details of work done | Send details of work done | Send details of work done | Send details of work done | Integrate current system | Send details of work done | Send details of work done |   Send details of work done   |         Integrate sprint         |
+| Team meeting @9:30-11:30 |                           |                           | Team meeting @13:30-14:30 |                           | Team meeting @9:30-11:30 |                           |                           | Industry meeting @13:30-14:30 | Integration meeting @15:00-16:00 |
+|                          |       Dev + testing       |       Dev + testing       |       Dev + testing       |       Dev + testing       |      Dev + testing       |       Dev + testing       |       Dev + testing       |         Dev + testing         |       Sprint Retrospective       |
+
+# Sprint 11
+Dates: 28 September 2026 - 9 October 2026
+
+|          17/08           |           18/08           |           19/08           |           20/08           |           21/08           |          24/08           |           25/08           |           26/08           |             27/08             |              28/08               |
+| :----------------------: | :-----------------------: | :-----------------------: | :-----------------------: | :-----------------------: | :----------------------: | :-----------------------: | :-----------------------: | :---------------------------: | :------------------------------: |
+|     Sprint Planning      | Send details of work done | Send details of work done | Send details of work done | Send details of work done | Integrate current system | Send details of work done | Send details of work done |   Send details of work done   |         Integrate sprint         |
+| Team meeting @9:30-11:30 |                           |                           | Team meeting @13:30-14:30 |                           | Team meeting @9:30-11:30 |                           |                           | Industry meeting @13:30-14:30 | Integration meeting @15:00-16:00 |
+|                          |       Dev + testing       |       Dev + testing       |       Dev + testing       |       Dev + testing       |      Dev + testing       |       Dev + testing       |       Dev + testing       |         Dev + testing         |       Sprint Retrospective       |
