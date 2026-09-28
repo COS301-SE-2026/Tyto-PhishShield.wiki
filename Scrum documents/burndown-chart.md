@@ -285,16 +285,16 @@ Finalized company service, added comms tracking service, added llm categorizatio
 Deploy for demo 4
 TODOs:
 
- - [] Spear Phishing (Darius)
- - [] Spear Phishing integration (Nico + Darius)
+ - [ ] Spear Phishing (Darius)
+ - [ ] Spear Phishing integration (Nico + Darius)
  - [X] Add incorrect questions category recording for spear phishing (Josua)
- - [] Back-button on help menu (Frikkie)
+ - [ ] Back-button on help menu (Frikkie)
  - [X] Record Messages in comms tracking? (Heindrich)
  - [X] Update Gateway resend domain usage (Heindrich)
- - [] Import (Microsoft company) users on staging to test deployed system (Heindrich)
- - [] Integrate comms tracking graph (Frikkie)
- - [] Update deploy infrastructure (Josua)
- - [] Add users to Microsoft company (Josua)
+ - [ ] Import (Microsoft company) users on staging to test deployed system (Heindrich)
+ - [ ] Integrate comms tracking graph (Frikkie)
+ - [ ] Update deploy infrastructure (Josua)
+ - [X] Add users to Microsoft company (Josua)
 
 ## Burndown
 
