@@ -289,7 +289,7 @@ TODOs:
  - [] Spear Phishing integration (Nico + Darius)
  - [X] Add incorrect questions category recording for spear phishing (Josua)
  - [] Back-button on help menu (Frikkie)
- - [] Record Messages in comms tracking? (Heindrich)
+ - [X] Record Messages in comms tracking? (Heindrich)
  - [X] Update Gateway resend domain usage (Heindrich)
  - [] Import (Microsoft company) users on staging to test deployed system (Heindrich)
  - [] Integrate comms tracking graph (Frikkie)
