@@ -264,9 +264,9 @@ Finalize backend services for demo 4, implement comms tracking service, implemen
 xychart-beta
     title "Sprint 10 Burndown"
     x-axis ["14/08", "15/09", "16/09", "17/09", "18/09", "21/09", "22/09", "23/09", "24/09", "25/09"]
-    y-axis "Points Remaining" 0 --> 150
+    y-axis "Points Remaining" 0 --> 110
 
-    line "Ideal" [108, 96, 84, 72, 69, 48, 36, 24, 12, 0]
+    line "Ideal" [108, 96, 84, 72, 60, 48, 36, 24, 12, 0]
     line "Actual" [108, 103, 85, 85, 70, 55, 52, 31, 14, 0]
 ```
 
