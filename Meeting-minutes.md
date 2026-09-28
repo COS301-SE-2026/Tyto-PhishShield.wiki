@@ -2,6 +2,29 @@
 1. **Meeting Details** <br>
     Project Name: Tyto-PhishShield <br>
     Client: Tyto/DNS <br>
+    Meeting Number: 33 <br>
+    Meeting Type: Internal sprint-planning meeting <br>
+    Date: 28/09/2026 <br>
+    Time: 10:30 <br>
+    Location: Online (Discord) <br>
+2. **Attendees** <br>
+    Heindrich, Darius, Josua, Nico, Frikkie(online)
+3. **Apologies** <br>
+    Frikkie apologized as he was busy, but still attended online
+4. **Discussion Summary** <br>
+   - Nico asked Frikkie to put a back button on the Help page if the user is not logged in.
+   - Frikkie will make PR for comms tracking graph tonight.
+   - Darius and Nico will work on mailing integration.
+   - Heindrich will populate data in the website once deployed.
+   - Heindrich will add message info from slack if possible.
+   - Josua will deploy to staging.
+5. **Next Meeting** <br>
+    - 29 September 2026
+
+## Minutes of the Meeting (Internal)
+1. **Meeting Details** <br>
+    Project Name: Tyto-PhishShield <br>
+    Client: Tyto/DNS <br>
     Meeting Number: 31 <br>
     Meeting Type: Internal sprint-planning meeting <br>
     Date: 20/09/2026 <br>
@@ -795,6 +818,26 @@ Agreed priority is to close out the remaining In Progress P0 items (analytics se
     - Use of Zustand as state management tool was recommended
     - Use of ORM in database management was recommended
     - Both the client and the FiveGuys team expressed enthusiasm and confidence regarding the proposed project
+
+## Minutes of the Meeting (Internal)
+1. **Meeting Details** <br>
+    Project Name: Tyto-PhishShield <br>
+    Client: Tyto/DNS <br>
+    Meeting Number: 33 <br>
+    Meeting Type: Internal sprint-planning meeting <br>
+    Date: 28/09/2026 <br>
+    Time: 10:30 <br>
+    Location: Online (Discord) <br>
+2. **Attendees** <br>
+    Heindrich, Darius, Josua, Nico, Frikkie(online)
+3. **Apologies** <br>
+    Frikkie apologized as he was busy, but still attended online
+4. **Discussion Summary** <br>
+   - Nico asked Frikkie to put a back button on the Help page if the user is not logged in.
+   - Frikkie will make PR for comms tracking graph tonight.
+   - Darius and Nico will work on mailing integration.
+   - Heindrich will populate data in the website once deployed.
+   - Heindrich will add message info from slack if possible.
+   - Josua will deploy to staging.
 5. **Next Meeting** <br>
-	TBA <br>
----
+    - 24 September 2026
