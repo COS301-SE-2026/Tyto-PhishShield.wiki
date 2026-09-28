@@ -252,7 +252,7 @@ Began setting things up for wow factors
 
 | Metric   | Value | Unit                   |
 | -------- | ----- | ---------------------- |
-| Velocity | 72.5 | issue esitmates / week |
+| Velocity | 72.5 | issue estimates / week |
 # Sprint 10 Summary
 
 ## Goal
@@ -277,5 +277,41 @@ Finalized company service, added comms tracking service, added llm categorizatio
 
 | Metric   | Value | Unit                   |
 | -------- | ----- | ---------------------- |
-| Velocity | 54 | issue esitmates / week |
+| Velocity | 54 | issue estimates / week |
 
+# Sprint 11 Summary
+
+## Goal
+Deploy for demo 4
+TODOs:
+
+ - [] Spear Phishing (Darius)
+ - [] Spear Phishing integration (Nico + Darius)
+ - [X] Add incorrect questions category recording for spear phishing (Josua)
+ - [] Back-button on help menu (Frikkie)
+ - [] Record Messages in comms tracking? (Heindrich)
+ - [X] Update Gateway resend domain usage (Heindrich)
+ - [] Import (Microsoft company) users on staging to test deployed system (Heindrich)
+ - [] Integrate comms tracking graph (Frikkie)
+ - [] Update deploy infrastructure (Josua)
+ - [] Add users to Microsoft company (Josua)
+
+## Burndown
+
+```mermaid
+xychart-beta
+    title "Sprint 11 Burndown"
+    x-axis ["28/09", "29/09", "30/09", "01/10", "02/10", "05/10", "06/10", "07/10", "08/10", "09/10"]
+    y-axis "Points Remaining" 0 --> 110
+
+    line "Ideal" [108, 96, 84, 72, 60, 48, 36, 24, 12, 0]
+    line "Actual" [0]
+```
+
+## Completed Work
+
+## Metrics
+
+| Metric   | Value | Unit                   |
+| -------- | ----- | ---------------------- |
+| Velocity | | issue estimates / week |
